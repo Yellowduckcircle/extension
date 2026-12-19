@@ -885,5 +885,149 @@
     "upstream_path": "https://raw.githubusercontent.com/lethituyen/vbooks-extension/72439ef47fd6aabb0372db1b1763cf8a1e4d8340/omegascans/plugin.zip",
     "dir": "omega-scans-en",
     "upstream_sha256": "78ba971c986638d6d6a6b7b0146ead8e36421c72054d373ae238297a6dbff7d5"
+  },
+  "ChillAudio TTS": {
+    "upstream": "dat-bi/ext-vbook",
+    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/chillaudio-tts/plugin.zip",
+    "dir": "chillaudio-tts",
+    "upstream_sha256": "3ef058cb856e7d7d656122d4b00898839acad3f51daa12b57cde8f44b52526d2"
+  },
+  "AI Chat": {
+    "upstream": "BaoBao666888/ext-vbook-w",
+    "commit": "f1724032b72fc3acc3827e734cee51805a250ad6",
+    "version": 19,
+    "upstream_path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/f1724032b72fc3acc3827e734cee51805a250ad6/aichat/plugin.zip",
+    "dir": "ai-chat",
+    "upstream_sha256": "1a64fcf4e08c38f0652e6884db8bfaab1cbd363efd694361a428b588711853e7"
+  },
+  "FPT AI TTS": {
+    "upstream": "kychitoge/vbook-ext",
+    "commit": "999a322ca446b7edcb7a585f0809e014aaa4c9b8",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/kychitoge/vbook-ext/999a322ca446b7edcb7a585f0809e014aaa4c9b8/extensions/tts/fpt_ai_tts/plugin.zip",
+    "dir": "fpt-ai-tts",
+    "upstream_sha256": "212c26a5d21ac5445b610fd3bbaa5fa6f33d0d66d58566aba02ad8dd47160bac"
+  },
+  "Viettel AI TTS": {
+    "upstream": "kychitoge/vbook-ext",
+    "commit": "999a322ca446b7edcb7a585f0809e014aaa4c9b8",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/kychitoge/vbook-ext/999a322ca446b7edcb7a585f0809e014aaa4c9b8/extensions/tts/viettelai_tts/plugin.zip",
+    "dir": "viettel-ai-tts",
+    "upstream_sha256": "05d0669886e6a5253f84ae56070a25abfda4c74dcb43a344da176c5d7438ab3e"
+  },
+  "HDSD AI": {
+    "upstream": "kychitoge/vbook-ext",
+    "commit": "999a322ca446b7edcb7a585f0809e014aaa4c9b8",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/kychitoge/vbook-ext/999a322ca446b7edcb7a585f0809e014aaa4c9b8/extensions/ai/vbook_hdsd/plugin.zip",
+    "dir": "hdsd-ai",
+    "upstream_sha256": "3b369476ea022bf0d29e2ecdcf948cd02cdf587b73134c7ab50d4d0a8b7ad8a6"
+  },
+  "Multi TTS VN": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 23,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/tts/Meo_multi_tts/plugin.zip",
+    "dir": "multi-tts-vn",
+    "upstream_sha256": "d15646e5b2fb6649935d8f85ad0f1edc5e437a513858dcc1abcf83dcfa573a27"
+  },
+  "Google TTS": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/google-tts/plugin.zip",
+    "dir": "google-tts",
+    "upstream_sha256": "84d2d130bd6b4635dd5968fa76daacbfb677ca623dce79791a319ee8b18aa772"
+  },
+  "Gemini TTS": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/gemini-tts/plugin.zip",
+    "dir": "gemini-tts",
+    "upstream_sha256": "7263699a735513360fd35f8971ec4af2eb5a897e12ac5019f7d63cb42611dc72"
+  },
+  "Zalo AI TTS": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/zalo-tts/plugin.zip",
+    "dir": "zalo-ai-tts",
+    "upstream_sha256": "293cdfb58ebfa415cef9eca03e5552fca259c3820603ce293d1b5fe5b0077464"
+  },
+  "Tiktok TTS": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/tiktok-tts/plugin.zip",
+    "dir": "tiktok-tts",
+    "upstream_sha256": "0cff304aca305812e6cd0ca464c4cad6c32f149ff586dee7204e6a21299a974c"
+  },
+  "Gemini AI": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/gemini-ai/plugin.zip",
+    "dir": "gemini-ai",
+    "upstream_sha256": "1635c62b9550f478ed02e3358dd875caf87cafb778b437a3858ffc5aedd6636c"
+  },
+  "ChatGPT AI": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/chatgpt-ai/plugin.zip",
+    "dir": "chatgpt-ai",
+    "upstream_sha256": "cf06be0ecdf997d9f84bcf0796b95d9e6824e89cc7c63a2c28fd7bb7b9af65c5"
+  },
+  "Claude AI": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/claude-ai/plugin.zip",
+    "dir": "claude-ai",
+    "upstream_sha256": "2b1fc1ffc2b35865c73b6c3081a427b1746f56f42f0db9477d7132a26b94ab8d"
+  },
+  "DeepSeek AI": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/deepseek-ai/plugin.zip",
+    "dir": "deepseek-ai",
+    "upstream_sha256": "e61fbd4ffc86d3b41b615fbd1fafa82dd104d18fd3e6ebbec2899f7d891c4d72"
+  },
+  "Grok AI": {
+    "upstream": "Darkrai9x/vbook-extensions",
+    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/grok-ai/plugin.zip",
+    "dir": "grok-ai",
+    "upstream_sha256": "46e5cf53766d65aa01075572833644e83e1f5e67fc60242fc8aa3d8362156988"
+  },
+  "OpenAI-like TTS": {
+    "upstream": "github-release",
+    "commit": "",
+    "version": 5,
+    "upstream_path": "https://github.com/phineas-pta/my-vbook-ext/releases/latest/download/tts-openai.zip",
+    "dir": "openai-like-tts",
+    "upstream_sha256": "f56ea89b3dff314a6c22e020b59678a337fe1076903c3d0ca69ea0f8cce20a4e"
+  },
+  "OpenAI-like assistant": {
+    "upstream": "github-release",
+    "commit": "",
+    "version": 3,
+    "upstream_path": "https://github.com/phineas-pta/my-vbook-ext/releases/latest/download/chat-openai.zip",
+    "dir": "openai-like-assistant",
+    "upstream_sha256": "b11310fdc800c62da1cd74170a63de450e132e9241f55ecf7f4d7dcacf27a895"
+  },
+  "EverAI TTS": {
+    "upstream": "Khang-ayart/vbook-extensions",
+    "commit": "50930313f62f72c8790a99873001d1f56dc3847f",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Khang-ayart/vbook-extensions/50930313f62f72c8790a99873001d1f56dc3847f/dist/everai-tts.zip",
+    "dir": "everai-tts",
+    "upstream_sha256": "d5d9e8c6e14bc90ac2dd41e486997ca5fcf80aa1cd1970c4bb6c4af550252c3a"
   }
 }

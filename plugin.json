@@ -1235,6 +1235,204 @@
       "description": "Đọc truyện trên trang omegascans.org (tác giả gốc: Nhocconsr)",
       "type": "comic",
       "locale": "en_EN"
+    },
+    {
+      "name": "ChillAudio TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chillaudio-tts/plugin.zip",
+      "version": 1,
+      "source": "https://chillaudio.org",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chillaudio-tts/icon.png",
+      "description": "Nghe truyen bang 4 giong TTS Viet cua ChillAudio/CapCut SAMI (tác giả gốc: B)",
+      "type": "tts",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "AI Chat",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ai-chat/plugin.zip",
+      "version": 19,
+      "source": "https://aistudio.google.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ai-chat/icon.png",
+      "description": "[TEST] AI Chat cho VBook. \nHỗ trợ Gemini, bộ nhớ dài hạn, tool native, Sửa tên/QT/VP, tìm/đọc web và ảnh theo URL, xử lý dữ liệu theo ref, tra cứu kho cộng đồng, file text tạm Filebin, bảng Name WikiCV, lệnh nhanh /help, kiểm sức khỏe /health và hướng dẫn VBook.\nModel chat lấy từ API key tại Cài đặt → API và hội thoại, /models refresh để quét lại. (tác giả gốc: QuocBao)",
+      "type": "ai",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "FPT AI TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/fpt-ai-tts/plugin.zip",
+      "version": 1,
+      "source": "https://console.fpt.ai/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/fpt-ai-tts/icon.png",
+      "description": "Nghe truyện bằng FPT AI Text-to-Speech. Hỗ trợ giọng Bắc/Trung/Nam.\n\n FREE 100.000 KÍ TỰ/THÁNG/project. Một acc có thể có nhiều project\n\nHƯỚNG DẪN LẤY API KEY:\n\n 1. Vào trang nguồn đăng nhập\n 2. Tạo project + tạo api key \n 3. copy api key dán vào cấu hình ext (tác giả gốc: kychi)",
+      "type": "tts",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Viettel AI TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/viettel-ai-tts/plugin.zip",
+      "version": 1,
+      "source": "https://viettelai.vn/dashboard/token",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/viettel-ai-tts/icon.png",
+      "description": "Nghe truyện bằng Viettel AI Text-to-Speech. 16 giọng Bắc/Trung/Nam đa dạng.\n\nMIỄN PHÍ 50.000 ký tự tháng đầu, gia hạn 20K/50K ký tự mỗi tháng.\n\nHƯỚNG DẪN: Vào trang nguồn → Đăng nhập → Vào Dashboard/Token → Copy token dán vào cài đặt ext. (tác giả gốc: kychi)",
+      "type": "tts",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "HDSD AI",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hdsd-ai/plugin.zip",
+      "version": 2,
+      "source": "https://vbookapp.gitbook.io/huong-dan-su-dung",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hdsd-ai/icon.png",
+      "description": "Trợ lý tra cứu hướng dẫn sử dụng vBook trực tiếp từ tài liệu chính thức (tác giả gốc: vbook)",
+      "type": "ai",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Multi TTS VN",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/multi-tts-vn/plugin.zip",
+      "version": 23,
+      "source": "https://ai.zalo.solutions/docs/api/getting-started",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/multi-tts-vn/icon.png",
+      "description": "Đọc văn bản bằng Zalo AI, ElevenLabs, FPT.AI và Viettel AI; hỗ trợ nhiều API key (dán hàng loạt, phân tách bằng dấu phẩy/xuống dòng), cân bằng tải vòng tròn (Round-Robin) chống rate-limit 429, tự động chuyển key khi hết quota, tải phân trang giọng ElevenLabs và đồng bộ danh sách giọng Viettel AI từ API.\n\nHƯỚNG DẪN CÀI ĐẶT\n1. Chọn Dịch vụ TTS (Zalo AI, ElevenLabs, FPT.AI hoặc Viettel AI).\n2. Trong mục \"API key / token\", nhấn \"Thêm\" hoặc dán hàng loạt nhiều key (ngăn cách bởi dấu phẩy \",\" hoặc xuống dòng):\n   - Zalo AI: ZAI:key_cua_ban (hoặc nhập thẳng key)\n   - ElevenLabs: EL:sk_key_cua_ban (hoặc nhập thẳng key)\n   - FPT.AI: FPT:key_cua_ban (hoặc nhập thẳng key)\n   - Viettel AI: VTAI:token_cua_ban (hoặc nhập thẳng token, tự lọc Bearer)\n3. Chọn Chế độ dùng nhiều key: Vòng tròn (Round-Robin) để chống lỗi 429 hoặc Tuần tự (Failover).\n4. Chọn giọng đọc phù hợp với dịch vụ đã chọn.\n5. Chọn model (nếu dùng ElevenLabs); các tùy chọn giới hạn ký tự và tải trước ở bên dưới.\n\nLẤY API KEY / TOKEN\n- Zalo AI: https://ai.zalo.solutions/docs/api/getting-started\n- ElevenLabs: https://elevenlabs.io/docs/api-reference/authentication\n- FPT.AI: https://docs.fpt.ai/docs/en/console/documentation/console/\n- Viettel AI: https://viettelai.vn/en/tai-lieu\n\nKhóa được lưu bảo mật trong cài đặt vBook. Không chia sẻ cấu hình có chứa khóa. (tác giả gốc: Meo)",
+      "type": "tts",
+      "locale": "vi"
+    },
+    {
+      "name": "Google TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/google-tts/plugin.zip",
+      "version": 3,
+      "source": "https://translate.google.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/google-tts/icon.png",
+      "description": "Nghe truyện bằng Google TTS (tác giả gốc: vBook)",
+      "type": "tts",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Gemini TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/gemini-tts/plugin.zip",
+      "version": 2,
+      "source": "https://ai.google.dev",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/gemini-tts/icon.png",
+      "description": "Nghe truyện bằng Gemini TTS (Gemini API, dùng API key của bạn) (tác giả gốc: vBook)",
+      "type": "tts",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Zalo AI TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/zalo-ai-tts/plugin.zip",
+      "version": 1,
+      "source": "https://ai.zalo.cloud/docs/api/getting-started",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/zalo-ai-tts/icon.png",
+      "description": "Nghe truyện bằng Zalo AI TTS (tác giả gốc: vBook)",
+      "type": "tts",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Tiktok TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/tiktok-tts/plugin.zip",
+      "version": 1,
+      "source": "https://www.tiktok.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/tiktok-tts/icon.png",
+      "description": "Nghe truyện bằng Tiktok TTS (tác giả gốc: vBook)",
+      "type": "tts",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Gemini AI",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/gemini-ai/plugin.zip",
+      "version": 6,
+      "source": "https://ai.google.dev",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/gemini-ai/icon.png",
+      "description": "Trợ lý AI dùng Google Gemini (chat, tóm tắt, giải thích...) (tác giả gốc: vBook)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "ChatGPT AI",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chatgpt-ai/plugin.zip",
+      "version": 2,
+      "source": "https://platform.openai.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chatgpt-ai/icon.png",
+      "description": "Trợ lý AI dùng OpenAI ChatGPT (chat, tóm tắt, giải thích...) (tác giả gốc: vBook)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "Claude AI",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/claude-ai/plugin.zip",
+      "version": 2,
+      "source": "https://platform.claude.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/claude-ai/icon.png",
+      "description": "Trợ lý AI dùng Anthropic Claude (chat, tóm tắt, giải thích...) (tác giả gốc: vBook)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "DeepSeek AI",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/deepseek-ai/plugin.zip",
+      "version": 1,
+      "source": "https://platform.deepseek.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/deepseek-ai/icon.png",
+      "description": "Trợ lý AI dùng DeepSeek (chat, tóm tắt, giải thích...) (tác giả gốc: vBook)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "Grok AI",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/grok-ai/plugin.zip",
+      "version": 1,
+      "source": "https://console.x.ai",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/grok-ai/icon.png",
+      "description": "Trợ lý AI dùng xAI Grok (chat, tóm tắt, giải thích...) (tác giả gốc: vBook)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "OpenAI-like TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/openai-like-tts/plugin.zip",
+      "version": 5,
+      "source": "https://example.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/openai-like-tts/icon.png",
+      "description": "(support selfhost) (tác giả gốc: phineas-pta)",
+      "type": "tts",
+      "locale": "global"
+    },
+    {
+      "name": "OpenAI-like assistant",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/openai-like-assistant/plugin.zip",
+      "version": 3,
+      "source": "https://example.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/openai-like-assistant/icon.png",
+      "description": "(support selfhost) (tác giả gốc: phineas-pta)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "EverAI TTS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/everai-tts/plugin.zip",
+      "version": 3,
+      "source": "https://everai.vn",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/everai-tts/icon.png",
+      "description": "Đọc truyện bằng giọng EverAI (tiếng Việt, Anh, Trung, Nhật, Hàn...). Cần API key tạo tại everai.vn/api. (tác giả gốc: RyoK)",
+      "type": "tts",
+      "locale": "vi_VN"
     }
   ]
 }
