@@ -63,7 +63,7 @@
       "name": "sinodan",
       "author": "Yellowduckcircle",
       "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/sinodan/plugin.zip",
-      "version": 2,
+      "version": 3,
       "source": "https://www.sinodan.link",
       "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/sinodan/icon.png",
       "description": "Đọc truyện trên trang sinodan",
@@ -195,7 +195,7 @@
       "name": "Truyện Full",
       "author": "Yellowduckcircle",
       "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-full/plugin.zip",
-      "version": 15,
+      "version": 16,
       "source": "https://truyenfull.live",
       "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-full/icon.png",
       "description": "Đọc truyện trên trang Truyện Full",
@@ -434,17 +434,6 @@
       "locale": "vi_VN"
     },
     {
-      "name": "nHentai",
-      "author": "Yellowduckcircle",
-      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/nhentai/plugin.zip",
-      "version": 6,
-      "source": "https://nhentai.net",
-      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/nhentai/icon.png",
-      "description": "Đọc truyện trên trang nHentai",
-      "type": "comic",
-      "locale": "locale"
-    },
-    {
       "name": "ranwen",
       "author": "Yellowduckcircle",
       "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ranwen/plugin.zip",
@@ -454,17 +443,6 @@
       "description": "Đọc truyện trên trang http://www.ranwen.la",
       "type": "chinese_novel",
       "locale": "zh_CN"
-    },
-    {
-      "name": "qubook",
-      "author": "Yellowduckcircle",
-      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/qubook/plugin.zip",
-      "version": 2,
-      "source": "https://sj.qubook.cc/",
-      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/qubook/icon.png",
-      "description": "Đọc truyện trên trang qubook.cc",
-      "type": "chinese_novel",
-      "locale": "zh-CN"
     },
     {
       "name": "pixiv",
@@ -487,17 +465,6 @@
       "description": "",
       "type": "chinese_novel",
       "locale": "zh_CN"
-    },
-    {
-      "name": "Bạch Ngọc Sách",
-      "author": "Yellowduckcircle",
-      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/bach-ngoc-sach/plugin.zip",
-      "version": 14,
-      "source": "https://bachngocsach.cc/reader",
-      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/bach-ngoc-sach/icon.png",
-      "description": "Đọc truyện trên trang bachngocsach.com.vn/reader (tác giả gốc: vBook)",
-      "type": "novel",
-      "locale": "vi_VN"
     },
     {
       "name": "Gác Sách",
@@ -562,17 +529,6 @@
       "source": "https://metruyenchu.vn",
       "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-chu/icon.png",
       "description": "Đọc truyện trên trang Truyện Chữ (tác giả gốc: vBook)",
-      "type": "novel",
-      "locale": "vi_VN"
-    },
-    {
-      "name": "Thích Đọc Truyện",
-      "author": "Yellowduckcircle",
-      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/thich-oc-truyen/plugin.zip",
-      "version": 7,
-      "source": "https://thichdoctruyen.xyz",
-      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/thich-oc-truyen/icon.png",
-      "description": "Đọc truyện trên trang Thích Đọc Truyện (tác giả gốc: vBook)",
       "type": "novel",
       "locale": "vi_VN"
     },

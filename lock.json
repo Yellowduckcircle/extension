@@ -26,10 +26,11 @@
   "sinodan": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 2,
+    "version": 3,
     "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/sinodan.zip",
     "dir": "sinodan",
-    "upstream_sha256": "69b6e0e34641b54ea38bd8b6486a2b2bb1dc910481f174c73fee5023bb4d9bda"
+    "upstream_sha256": "69b6e0e34641b54ea38bd8b6486a2b2bb1dc910481f174c73fee5023bb4d9bda",
+    "local_patch": true
   },
   "h528": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
@@ -127,10 +128,11 @@
   "Truyện Full": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 15,
+    "version": 16,
     "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenfull/plugin.zip",
     "dir": "truyen-full",
-    "upstream_sha256": "369881c5f3c9480dd6695496340eff81c61f171be8b3283f966c8690e2b49289"
+    "upstream_sha256": "369881c5f3c9480dd6695496340eff81c61f171be8b3283f966c8690e2b49289",
+    "local_patch": true
   },
   "Wattpad": {
     "upstream": "Darkrai9x/vbook-extensions",
@@ -300,14 +302,6 @@
     "dir": "hako-novel",
     "upstream_sha256": "7c2aba6af58d3632a7a345131c92cb12ffe2e5a7b1c292350ad448132785dd87"
   },
-  "nHentai": {
-    "upstream": "Darkrai9x/vbook-extensions",
-    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 6,
-    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/nhentai/plugin.zip",
-    "dir": "nhentai",
-    "upstream_sha256": "71f7bdf8db470fb878647fffbead342768253e4a6a3c48b4c5e8253e3ef57e59"
-  },
   "ranwen": {
     "upstream": "dat-bi/ext-vbook",
     "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
@@ -315,14 +309,6 @@
     "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/ranwen/plugin.zip",
     "dir": "ranwen",
     "upstream_sha256": "992656c48d14621bf576773ad2c214fc84b48f4a922fe59c4fcb0913f90a4ca5"
-  },
-  "qubook": {
-    "upstream": "dat-bi/ext-vbook",
-    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 2,
-    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/qubook/plugin.zip",
-    "dir": "qubook",
-    "upstream_sha256": "1438443e6c616643d3a46fca23625d39fb064d56037d502165e80cacf9793e44"
   },
   "pixiv": {
     "upstream": "Moleys/vbook-ext",
@@ -339,14 +325,6 @@
     "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/biqugezz.zip",
     "dir": "biqugezz",
     "upstream_sha256": "f41272aa7a497eef342dfb2010cbad0a747c09f76cd730031c162db43a593f7d"
-  },
-  "Bạch Ngọc Sách": {
-    "upstream": "Darkrai9x/vbook-extensions",
-    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 14,
-    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/bachngocsach/plugin.zip",
-    "dir": "bach-ngoc-sach",
-    "upstream_sha256": "508c0d0c6488d8d9e76ff96eaee61d9ac9886c5b7eb8bfcfc940a095a5f6f680"
   },
   "Gác Sách": {
     "upstream": "Darkrai9x/vbook-extensions",
@@ -395,14 +373,6 @@
     "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenchu/plugin.zip",
     "dir": "truyen-chu",
     "upstream_sha256": "a117e0bab8c25b6846a7bee520ba8fc1e3e075a33dc757ef4ba4441c83903c83"
-  },
-  "Thích Đọc Truyện": {
-    "upstream": "Darkrai9x/vbook-extensions",
-    "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 7,
-    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/thichdoctruyen/plugin.zip",
-    "dir": "thich-oc-truyen",
-    "upstream_sha256": "1ff89d124a99d4f5287d031a9d4ac47ac0bbe58cd3ddd005f4e3884dab0aecf5"
   },
   "HentaiVN": {
     "upstream": "Darkrai9x/vbook-extensions",
