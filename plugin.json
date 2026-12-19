@@ -1,0 +1,19 @@
+{
+    "metadata":  {
+                     "author":  "Yellowduckcircle",
+                     "description":  "Kho tiện ích vBook"
+                 },
+    "data":  [
+                 {
+                     "name":  "Bing TTS (retry)",
+                     "author":  "vBook",
+                     "path":  "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/bing-tts-retry/plugin.zip",
+                     "version":  4,
+                     "source":  "https://www.bing.com/translator",
+                     "icon":  "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/bing-tts-retry/icon.png",
+                     "description":  "Nghe truyện bằng Bing TTS, tự thử lại khi Bing trả lỗi 500",
+                     "type":  "tts",
+                     "locale":  "vi_VN"
+                 }
+             ]
+}
