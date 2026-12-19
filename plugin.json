@@ -751,6 +751,171 @@
       "description": "Lượt Truyện - Đọc truyện tranh online (tác giả gốc: Gold2k2k2k)",
       "type": "comic",
       "locale": "vi_VN"
+    },
+    {
+      "name": "17k",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/17k/plugin.zip",
+      "version": 3,
+      "source": "https://www.17k.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/17k/icon.png",
+      "description": "Đọc truyện trên trang https://www.17k.com (tác giả gốc: hajljnopera)",
+      "type": "chinese_novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "czbooks",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/czbooks/plugin.zip",
+      "version": 2,
+      "source": "https://czbooks.net",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/czbooks/icon.png",
+      "description": "Đọc truyện trên trang https://czbooks.net (tác giả gốc: hajljnopera)",
+      "type": "chinese_novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Đọc Truyện 14",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/oc-truyen-14/plugin.zip",
+      "version": 8,
+      "source": "https://doctruyen14.biz/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/oc-truyen-14/icon.png",
+      "description": "Đọc Truyện 14 là trang web đọc truyện chữ online. (tác giả gốc: B)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "haitanglin",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/haitanglin/plugin.zip",
+      "version": 2,
+      "source": "https://www.haitanglin.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/haitanglin/icon.png",
+      "description": "Đọc truyện trên trang https://www.haitanglin.com (tác giả gốc: hajljnopera)",
+      "type": "chinese_novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Hentaifox.com",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hentaifox-com/plugin.zip",
+      "version": 3,
+      "source": "https://hentaifox.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hentaifox-com/icon.png",
+      "description": "Đọc truyện trên trang http://hentaifox.com/ (tác giả gốc: TH03)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Kho Truyện Chữ",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/kho-truyen-chu/plugin.zip",
+      "version": 8,
+      "source": "https://khotruyenchu.fun/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/kho-truyen-chu/icon.png",
+      "description": "Đọc truyện trên khotruyenchu.fun (tác giả gốc: B)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Kỳ huyễn",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ky-huyen/plugin.zip",
+      "version": 1,
+      "source": "https://kyhuyen.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ky-huyen/icon.png",
+      "description": "Đọc truyện trên trang Kỳ huyễn kyhuyen.com (tác giả gốc: B)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "LilyHub",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/lilyhub/plugin.zip",
+      "version": 3,
+      "source": "https://www.lilyhub.top/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/lilyhub/icon.png",
+      "description": "Đọc truyện Bách Hợp trên LilyHub - Những câu chuyện đáng thức đêm để đọc. (tác giả gốc: Alex)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "ptwxz",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ptwxz/plugin.zip",
+      "version": 4,
+      "source": "https://www.piaotia.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ptwxz/icon.png",
+      "description": "Đọc truyện trên trang https://www.piaotian.com (tác giả gốc: hajljnopera)",
+      "type": "chinese_novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Salty Vixen",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/salty-vixen/plugin.zip",
+      "version": 3,
+      "source": "https://www.saltyvixenstories.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/salty-vixen/icon.png",
+      "description": "Doc truyen tu saltyvixenstories.com (chuyen muc Truyen Viet Nam) (tác giả gốc: RyoK)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Si Truyện CV",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/si-truyen-cv/plugin.zip",
+      "version": 3,
+      "source": "https://sitruyencv.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/si-truyen-cv/icon.png",
+      "description": "Đọc truyện từ trang Si Truyện CV (sitruyencv.com) (tác giả gốc: Klein)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Truyen Hoan",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-hoan/plugin.zip",
+      "version": 3,
+      "source": "https://truyenhoan.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-hoan/icon.png",
+      "description": "Doc truyen tren trang Truyen Hoan (tác giả gốc: ivanzzz)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "wikicv",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/wikicv/plugin.zip",
+      "version": 1,
+      "source": "https://wikicv.org",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/wikicv/icon.png",
+      "description": "wikicv extension for VBook, đăng nhập bằng trình duyệt vbook (tác giả gốc: Alex)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Xa Lộ Sách",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xa-lo-sach/plugin.zip",
+      "version": 3,
+      "source": "https://xalosach.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xa-lo-sach/icon.png",
+      "description": "Xalosach.com là nền tảng đọc truyện chữ online, truyện dịch hay nhiều thể loại. (tác giả gốc: ivanzzz)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "xinyushuwu",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xinyushuwu/plugin.zip",
+      "version": 5,
+      "source": "https://m.xinyushuwu2.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xinyushuwu/icon.png",
+      "description": "Đọc truyện trên trang xinyushuwu. tác giả hajljnopera mà xóa rồi, dat-bi sửa (tác giả gốc: B)",
+      "type": "chinese_novel",
+      "locale": "vi-VN"
     }
   ]
 }

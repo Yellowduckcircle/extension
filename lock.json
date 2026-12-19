@@ -533,5 +533,125 @@
     "upstream_path": "https://raw.githubusercontent.com/Gold2k2k2k/HTri-Vbook-Ext/cd103c66b3b13aff10b3557248cca492a9b98e0c/luottruyen/luottruyen14.zip",
     "dir": "luottruyen",
     "upstream_sha256": "c7c2fbca5e2b2d152831b1332166910479bf5ac014854e4e76d780af9a457639"
+  },
+  "17k": {
+    "upstream": "hajljnopera/vbook-ext",
+    "commit": "d337675b804a2ad9eac8917df3242fd9ec06c75d",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/hajljnopera/vbook-ext/d337675b804a2ad9eac8917df3242fd9ec06c75d/17k/plugin.zip",
+    "dir": "17k",
+    "upstream_sha256": "eecd3876829f4e04f745051f7894b2822579f287a9dede24676f72906844c3e8"
+  },
+  "czbooks": {
+    "upstream": "hajljnopera/vbook-ext",
+    "commit": "d337675b804a2ad9eac8917df3242fd9ec06c75d",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/hajljnopera/vbook-ext/d337675b804a2ad9eac8917df3242fd9ec06c75d/czbooks/plugin.zip",
+    "dir": "czbooks",
+    "upstream_sha256": "7c9312e6859296d16cd4eb785e81a87a2a9399a2f61369271ade6aa35df5c72a"
+  },
+  "Đọc Truyện 14": {
+    "upstream": "dat-bi/ext-vbook",
+    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+    "version": 8,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/doctruyen14/plugin.zip",
+    "dir": "oc-truyen-14",
+    "upstream_sha256": "c2212e1dce9d3a29ee03f19143b55a1b57313798df155929ca923975cd5ef21e"
+  },
+  "haitanglin": {
+    "upstream": "hajljnopera/vbook-ext",
+    "commit": "d337675b804a2ad9eac8917df3242fd9ec06c75d",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/hajljnopera/vbook-ext/d337675b804a2ad9eac8917df3242fd9ec06c75d/haitanglin/plugin.zip",
+    "dir": "haitanglin",
+    "upstream_sha256": "f2214ef3d9b98dfad25d65b6ce02e14afd7d083a09777540fb388a5d7007ef49"
+  },
+  "Hentaifox.com": {
+    "upstream": "TuanHai03/vbook-extensions",
+    "commit": "c98002c3f07e1245a7e87099d4b31701330d1dbd",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/TuanHai03/vbook-extensions/c98002c3f07e1245a7e87099d4b31701330d1dbd/htfox/plugin.zip",
+    "dir": "hentaifox-com",
+    "upstream_sha256": "a31e87791aa69f6323c1e90b3daa529323227b0cc39384f99eb36d959d938f4e"
+  },
+  "Kho Truyện Chữ": {
+    "upstream": "dat-bi/ext-vbook",
+    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+    "version": 8,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/khotruyenchu/plugin.zip",
+    "dir": "kho-truyen-chu",
+    "upstream_sha256": "ae677016d292bcf3a53cffafdf92996885138260d2b8f897a1973698da0936ea"
+  },
+  "Kỳ huyễn": {
+    "upstream": "dat-bi/ext-vbook",
+    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/K%E1%BB%B3%20huy%E1%BB%85n/plugin.zip",
+    "dir": "ky-huyen",
+    "upstream_sha256": "3516bde725ae55b7c344a52d17a919a3235593ab750989830bef63bcea751e13"
+  },
+  "LilyHub": {
+    "upstream": "alexsonxxx/vbook",
+    "commit": "49ce8ba4eb2aa1b5557c9d1bda411ecf2efdb7ad",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/alexsonxxx/vbook/49ce8ba4eb2aa1b5557c9d1bda411ecf2efdb7ad/extensions/alex_lilyhub/plugin.zip",
+    "dir": "lilyhub",
+    "upstream_sha256": "6082fdff4a57b9f0a051a06b5f41a0dc4ce3dbbd9fe666a6c75b9caf334c71cd"
+  },
+  "ptwxz": {
+    "upstream": "hajljnopera/vbook-ext",
+    "commit": "d337675b804a2ad9eac8917df3242fd9ec06c75d",
+    "version": 4,
+    "upstream_path": "https://raw.githubusercontent.com/hajljnopera/vbook-ext/d337675b804a2ad9eac8917df3242fd9ec06c75d/ptwxz/plugin.zip",
+    "dir": "ptwxz",
+    "upstream_sha256": "812c0631601567617aa2d1cfc44d85db1e5e8f324c94fe9234e276d972d7f2a2"
+  },
+  "Salty Vixen": {
+    "upstream": "Khang-ayart/vbook-extensions",
+    "commit": "50930313f62f72c8790a99873001d1f56dc3847f",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Khang-ayart/vbook-extensions/50930313f62f72c8790a99873001d1f56dc3847f/dist/saltyvixen.zip",
+    "dir": "salty-vixen",
+    "upstream_sha256": "cef8d3cb54b5be2047fe0c74c08b07bf93e6b3c66ebe8051ac286badd5fe1fb8"
+  },
+  "Si Truyện CV": {
+    "upstream": "chillguyk5/vbook_Klein",
+    "commit": "a03dc5c70b5f4fbe453b67a687bbde4b0deff703",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/chillguyk5/vbook_Klein/a03dc5c70b5f4fbe453b67a687bbde4b0deff703/Sitruyen/plugin.zip",
+    "dir": "si-truyen-cv",
+    "upstream_sha256": "a26e574c556f22aaa5c130ab6f26380f58d62ef1007bf2d25f9bef73d3967723"
+  },
+  "Truyen Hoan": {
+    "upstream": "Ivan1hai/ext",
+    "commit": "7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Ivan1hai/ext/7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6/novel/truyenhoan.com_ok/plugin.zip",
+    "dir": "truyen-hoan",
+    "upstream_sha256": "b04a40326d4169c0d538583128bb462a060fe6bba7189d89c32e35fb6e8fb264"
+  },
+  "wikicv": {
+    "upstream": "alexsonxxx/vbook",
+    "commit": "49ce8ba4eb2aa1b5557c9d1bda411ecf2efdb7ad",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/alexsonxxx/vbook/49ce8ba4eb2aa1b5557c9d1bda411ecf2efdb7ad/extensions/wikicv/plugin.zip",
+    "dir": "wikicv",
+    "upstream_sha256": "a8791285969f66f1e0dad6f2166553ce8b98cb7790c9dffe752276f3da2b8789"
+  },
+  "Xa Lộ Sách": {
+    "upstream": "Ivan1hai/ext",
+    "commit": "7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Ivan1hai/ext/7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6/novel/xalosach_ok/plugin.zip",
+    "dir": "xa-lo-sach",
+    "upstream_sha256": "a2b987fe20d4b3267fe05bda45fb09c62ad9c85320ea5c72ca5510b72af2bf10"
+  },
+  "xinyushuwu": {
+    "upstream": "dat-bi/ext-vbook",
+    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+    "version": 5,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/xinyushuwu/plugin.zip",
+    "dir": "xinyushuwu",
+    "upstream_sha256": "5717b1e3f2f0ee89d09e76e3b6aa5b6d31c29a0435d9951fb565e66dd312edec"
   }
 }
