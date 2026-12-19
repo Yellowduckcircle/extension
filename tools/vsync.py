@@ -14,7 +14,7 @@ TAG = "Yellowduckcircle"
 OWN = "https://raw.githubusercontent.com/%s/extension/main" % TAG
 MAN = os.path.join(ROOT, "plugin.json")
 LOCK = os.path.join(ROOT, "lock.json")
-SKIP_BUILD = {"Bing TTS (retry)", "iSach", "sinodan", "Truyện Full", "Xbanxia"}   # ban sua tay, khong dong lai tu goc
+SKIP_BUILD = {"Bing TTS (retry)", "iSach", "sinodan", "Truyện Full", "Xbanxia", "Wattpad - Tiếng Việt"}   # ban sua tay, khong dong lai tu goc
 
 
 def curl(args, tries=3):
@@ -65,8 +65,13 @@ def fetch_zip(url):
 
 
 def retag(data):
-    """doi author trong metadata thanh nhan kho; khong parse JSON (nhieu goc co regex sai escape)."""
-    zin = zipfile.ZipFile(io.BytesIO(data)); out = io.BytesIO()
+    """doi author trong metadata thanh nhan kho; BO QUA goi encrypt:true (doi author lam hong giai ma trong app)."""
+    zin = zipfile.ZipFile(io.BytesIO(data))
+    if "plugin.json" in zin.namelist():
+        pj_raw = zin.read("plugin.json").decode("utf-8", "replace")
+        if re.search(r'"encrypt"\s*:\s*true', pj_raw, re.I):
+            return data, zin
+    out = io.BytesIO()
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zo:
         for n in zin.namelist():
             b = zin.read(n)

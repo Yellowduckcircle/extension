@@ -522,10 +522,11 @@
   "Wattpad - Tiếng Việt": {
     "upstream": "hienpro00123/vbook_MeoU",
     "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
-    "version": 22,
+    "version": 23,
     "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/wattpad/plugin.zip",
     "dir": "wattpad-tieng-viet",
-    "upstream_sha256": "92dc64f988b0a6fc91dbedb03fc2221babb2f09cb4c4d92125feeea1ce0958cb"
+    "upstream_sha256": "92dc64f988b0a6fc91dbedb03fc2221babb2f09cb4c4d92125feeea1ce0958cb",
+    "local_patch": true
   },
   "FanMTL": {
     "upstream": "Ivan1hai/ext",
