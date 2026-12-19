@@ -749,5 +749,77 @@
     "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/wattpad/plugin.zip",
     "dir": "wattpad-tieng-viet",
     "upstream_sha256": "92dc64f988b0a6fc91dbedb03fc2221babb2f09cb4c4d92125feeea1ce0958cb"
+  },
+  "FanMTL": {
+    "upstream": "Ivan1hai/ext",
+    "commit": "7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Ivan1hai/ext/7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6/eng_novel/fanmtl.com_ok/plugin.zip",
+    "dir": "fanmtl",
+    "upstream_sha256": "9877c789123553edbf9976d65cdd411ce878d74f17c91288c1d364ddbca3349c"
+  },
+  "ilwxs": {
+    "upstream": "Evamirion/vbook-ext",
+    "commit": "6cecc180d132df9611f17f8903006decb167cd8e",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Evamirion/vbook-ext/refs/heads/main/ilwxs/ilwxs.zip",
+    "dir": "ilwxs",
+    "upstream_sha256": "d37c0643fd3e6c4f81dd4e805e868368c423b9c71b6c213693b88b2d29b8ec02"
+  },
+  "Kho Đọc Sách": {
+    "upstream": "sonzin/vbook-extension",
+    "commit": "8f08ce890a0dce20b34292f17210ea4e8268ff98",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/sonzin/vbook-extension/8f08ce890a0dce20b34292f17210ea4e8268ff98/khodocsach/plugin.zip",
+    "dir": "kho-oc-sach",
+    "upstream_sha256": "e9ea83071415ef5eb07460a96ad39d84b7f83c7a2461c6b2b79b327ecd4551a7"
+  },
+  "Meosss": {
+    "upstream": "ustaezav/vbook-ext",
+    "commit": "692badb61fa64df0660a6f88bc7dc36ea9296eaf",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/692badb61fa64df0660a6f88bc7dc36ea9296eaf/meosss/plugin.zip",
+    "dir": "meosss",
+    "upstream_sha256": "326e0e42f679bf4e3d376f264bb3d7d8d1e1fd27646a0c129e23412df19d19f1"
+  },
+  "nHentai.one": {
+    "upstream": "b3x0m/vbook-ext",
+    "commit": "d8fb10edfe49f72e365d38a5e2bbb49310a7042e",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/b3x0m/vbook-ext/d8fb10edfe49f72e365d38a5e2bbb49310a7042e/nhentaione/plugin.zip",
+    "dir": "nhentai-one",
+    "upstream_sha256": "d82b886d4e3b4a0254f862f00906317501ca1cca0f138b1a987ecf371961769f"
+  },
+  "sjks88": {
+    "upstream": "Moleys/vbook-ext",
+    "commit": "8830dfc30d8e667f5643a1c2450fc17b35ac14ac",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Moleys/vbook-ext/8830dfc30d8e667f5643a1c2450fc17b35ac14ac/sjks88/plugin.zip",
+    "dir": "sjks88",
+    "upstream_sha256": "780570e70fb632a55406daf8bc96280d8bb8a283c3f3da261161ee4cef0e9c9b"
+  },
+  "TruyenDich.AI": {
+    "upstream": "yae-miko-313/ext-vbook",
+    "commit": "901ee9e64aad5027b0928cb3e8f61e99dbef1c07",
+    "version": 5,
+    "upstream_path": "https://raw.githubusercontent.com/yae-miko-313/ext-vbook/901ee9e64aad5027b0928cb3e8f61e99dbef1c07/extensions/novel/truyendich.ai/plugin.zip",
+    "dir": "truyendich-ai",
+    "upstream_sha256": "d15f544bb354325cac23a99de9f1c11f9a99c9ec3864bb3a0a62c65abe5f7f64"
+  },
+  "uukanshu": {
+    "upstream": "TuanHai03/vbook-extensions",
+    "commit": "c98002c3f07e1245a7e87099d4b31701330d1dbd",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/TuanHai03/vbook-extensions/c98002c3f07e1245a7e87099d4b31701330d1dbd/uukanshu/plugin.zip",
+    "dir": "uukanshu",
+    "upstream_sha256": "8a6985c272b6da8da840b2627e04b6141c927bf4c528c497b409df52b4be3e2a"
+  },
+  "Xbanxia": {
+    "upstream": "b3x0m/vbook-ext",
+    "commit": "d8fb10edfe49f72e365d38a5e2bbb49310a7042e",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/b3x0m/vbook-ext/d8fb10edfe49f72e365d38a5e2bbb49310a7042e/xbanxia/plugin.zip",
+    "dir": "xbanxia",
+    "upstream_sha256": "090a0fd872743a70f50cc418ae5e6a3796e5f0c8311d769ddcb27b49bc4cd986"
   }
 }

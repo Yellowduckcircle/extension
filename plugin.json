@@ -1048,6 +1048,105 @@
       "description": "Đọc truyện tiếng Việt trên Wattpad (tác giả gốc: Meo)",
       "type": "novel",
       "locale": "vi"
+    },
+    {
+      "name": "FanMTL",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/fanmtl/plugin.zip",
+      "version": 1,
+      "source": "https://www.fanmtl.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/fanmtl/icon.png",
+      "description": "Read Fan-Fiction & Web Novels on FanMTL (tác giả gốc: ivanzzz)",
+      "type": "novel",
+      "locale": "en_US"
+    },
+    {
+      "name": "ilwxs",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ilwxs/plugin.zip",
+      "version": 3,
+      "source": "https://www.ilwxs.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ilwxs/icon.png",
+      "description": "Đọc truyện trên trang https://www.ilwxs.com (tác giả gốc: Vearn)",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Kho Đọc Sách",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/kho-oc-sach/plugin.zip",
+      "version": 1,
+      "source": "https://khodocsach.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/kho-oc-sach/icon.png",
+      "description": "Đọc truyện trên trang Kho Đọc Sách (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Meosss",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/meosss/plugin.zip",
+      "version": 3,
+      "source": "https://meosss.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/meosss/icon.png",
+      "description": "Đọc truyện tranh trên Meosss (tác giả gốc: ustaezav)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "nHentai.one",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/nhentai-one/plugin.zip",
+      "version": 1,
+      "source": "https://nhentai.one",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/nhentai-one/icon.png",
+      "description": "Đọc truyện trên trang nHentai.one (tác giả gốc: bexom)",
+      "type": "comic",
+      "locale": "en_US"
+    },
+    {
+      "name": "sjks88",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/sjks88/plugin.zip",
+      "version": 1,
+      "source": "http://www.sjks88.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/sjks88/icon.png",
+      "description": "Đọc truyện trên trang http://www.sjks88.com (tác giả gốc: Moleys)",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "TruyenDich.AI",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyendich-ai/plugin.zip",
+      "version": 5,
+      "source": "https://truyendich.store",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyendich-ai/icon.png",
+      "description": "Đọc truyện trên TruyenDich.AI (tác giả gốc: hieu05)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "uukanshu",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/uukanshu/plugin.zip",
+      "version": 2,
+      "source": "https://uukanshu.cc",
+      "icon": "",
+      "description": "uukanshu (tác giả gốc: TH03)",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Xbanxia",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xbanxia/plugin.zip",
+      "version": 1,
+      "source": "https://www.xbanxia.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xbanxia/icon.png",
+      "description": "Đọc truyện trên trang Xbanxia (tác giả gốc: bexom)",
+      "type": "chinese_novel",
+      "locale": "zh-CN"
     }
   ]
 }
