@@ -729,6 +729,28 @@
       "description": "Đọc truyện trên trang TruyệnTR (tác giả gốc: vBook)",
       "type": "novel",
       "locale": "vi_VN"
+    },
+    {
+      "name": "AkayTruyen",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/akaytruyen/plugin.zip",
+      "version": 3,
+      "source": "https://akaytruyen.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/akaytruyen/icon.png",
+      "description": "Doc truyen tai AkayTruyen (tác giả gốc: ivanzzz)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "LuotTruyen",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/luottruyen/plugin.zip",
+      "version": 10,
+      "source": "https://luottruyen22.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/luottruyen/icon.png",
+      "description": "Lượt Truyện - Đọc truyện tranh online (tác giả gốc: Gold2k2k2k)",
+      "type": "comic",
+      "locale": "vi_VN"
     }
   ]
 }

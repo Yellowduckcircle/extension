@@ -517,5 +517,21 @@
     "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyentr/plugin.zip",
     "dir": "truyentr",
     "upstream_sha256": "7b8d831e3a506f81bf83f0aad02b240a3ec0d0c120101a7119d3a890dadba1ba"
+  },
+  "AkayTruyen": {
+    "upstream": "Ivan1hai/ext",
+    "commit": "7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Ivan1hai/ext/7b7476f2c16f1b0766ccec7fadf1ef8573dcf0e6/novel/akaytruyen.com_ok/plugin.zip",
+    "dir": "akaytruyen",
+    "upstream_sha256": "aad50091662f2e2e7937a257a76e1a1cb31d763ebb9ba94fb4e36aff78a2f4a8"
+  },
+  "LuotTruyen": {
+    "upstream": "Gold2k2k2k/HTri-Vbook-Ext",
+    "commit": "cd103c66b3b13aff10b3557248cca492a9b98e0c",
+    "version": 10,
+    "upstream_path": "https://raw.githubusercontent.com/Gold2k2k2k/HTri-Vbook-Ext/cd103c66b3b13aff10b3557248cca492a9b98e0c/luottruyen/luottruyen14.zip",
+    "dir": "luottruyen",
+    "upstream_sha256": "c7c2fbca5e2b2d152831b1332166910479bf5ac014854e4e76d780af9a457639"
   }
 }
