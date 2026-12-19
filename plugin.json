@@ -1147,6 +1147,94 @@
       "description": "Đọc truyện trên trang Xbanxia (tác giả gốc: bexom)",
       "type": "chinese_novel",
       "locale": "zh-CN"
+    },
+    {
+      "name": "20xs",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/20xs/plugin.zip",
+      "version": 3,
+      "source": "https://www.20xs.org",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/20xs/icon.png",
+      "description": "Đọc truyện trên trang www.20xs.org (tác giả gốc: Nhocconsr)",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Cool18 Images",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/cool18-images/plugin.zip",
+      "version": 3,
+      "source": "https://www.cool18.com/bbs",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/cool18-images/icon.png",
+      "description": "Xem ảnh và GIF từ diễn đàn 性趣贴图 (cool18.com) (tác giả gốc: ustaezav)",
+      "type": "comic",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Cool18 Novels",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/cool18-novels/plugin.zip",
+      "version": 1,
+      "source": "https://www.cool18.com/bbs4",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/cool18-novels/icon.png",
+      "description": "Đọc truyện chữ tiếng Trung từ diễn đàn 禁忌书屋 (cool18.com) (tác giả gốc: ustaezav)",
+      "type": "novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Cup2D",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/cup2d/plugin.zip",
+      "version": 2,
+      "source": "https://cup2d.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/cup2d/icon.png",
+      "description": "Đọc bộ ảnh cosplay, người đẹp trên Cup2D (tác giả gốc: ustaezav)",
+      "type": "comic",
+      "locale": "en_US"
+    },
+    {
+      "name": "ihuaben",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ihuaben/plugin.zip",
+      "version": 4,
+      "source": "https://www.ihuaben.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ihuaben/icon.png",
+      "description": "ihuaben (tác giả gốc: mizhm)",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "kanunu8",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/kanunu8/plugin.zip",
+      "version": 4,
+      "source": "https://www.kanunu8.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/kanunu8/icon.png",
+      "description": "Đọc truyện trên trang https://www.kanunu8.com (tác giả gốc: B)",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "NiaCG",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/niacg/plugin.zip",
+      "version": 1,
+      "source": "https://www.niacg.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/niacg/icon.png",
+      "description": "Đọc truyện tranh và xem ảnh từ niacg.com (tác giả gốc: ustaezav)",
+      "type": "comic",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Omega Scans [EN]",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/omega-scans-en/plugin.zip",
+      "version": 1,
+      "source": "https://omegascans.org",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/omega-scans-en/icon.png",
+      "description": "Đọc truyện trên trang omegascans.org (tác giả gốc: Nhocconsr)",
+      "type": "comic",
+      "locale": "en_EN"
     }
   ]
 }

@@ -821,5 +821,69 @@
     "upstream_path": "https://raw.githubusercontent.com/b3x0m/vbook-ext/d8fb10edfe49f72e365d38a5e2bbb49310a7042e/xbanxia/plugin.zip",
     "dir": "xbanxia",
     "upstream_sha256": "090a0fd872743a70f50cc418ae5e6a3796e5f0c8311d769ddcb27b49bc4cd986"
+  },
+  "20xs": {
+    "upstream": "lethituyen/vbooks-extension",
+    "commit": "72439ef47fd6aabb0372db1b1763cf8a1e4d8340",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/lethituyen/vbooks-extension/72439ef47fd6aabb0372db1b1763cf8a1e4d8340/20xs/plugin.zip",
+    "dir": "20xs",
+    "upstream_sha256": "49e022b5dbdbe494d372baa42218e615de2c2d3ac82e909fb4bf69d19865a158"
+  },
+  "Cool18 Images": {
+    "upstream": "ustaezav/vbook-ext",
+    "commit": "692badb61fa64df0660a6f88bc7dc36ea9296eaf",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/692badb61fa64df0660a6f88bc7dc36ea9296eaf/cool18-images/plugin.zip",
+    "dir": "cool18-images",
+    "upstream_sha256": "88619dcd94860d2af1dd77845de25de23561dd8dfad4b5d7f7711f59970d52e8"
+  },
+  "Cool18 Novels": {
+    "upstream": "ustaezav/vbook-ext",
+    "commit": "692badb61fa64df0660a6f88bc7dc36ea9296eaf",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/692badb61fa64df0660a6f88bc7dc36ea9296eaf/cool18-novels/plugin.zip",
+    "dir": "cool18-novels",
+    "upstream_sha256": "cc6655b38156b1e498775f11be93432d2c2fe273f89a5ca5f09475de430aaec1"
+  },
+  "Cup2D": {
+    "upstream": "ustaezav/vbook-ext",
+    "commit": "692badb61fa64df0660a6f88bc7dc36ea9296eaf",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/692badb61fa64df0660a6f88bc7dc36ea9296eaf/cup2d/plugin.zip",
+    "dir": "cup2d",
+    "upstream_sha256": "559ae97e5a6b3524ca290c0ccfd51ecba88342a9529fec1816e4f686021c55c9"
+  },
+  "ihuaben": {
+    "upstream": "mizhm/vbook-extensions",
+    "commit": "131940f953e73234b599dad143c68fcca8c6828d",
+    "version": 4,
+    "upstream_path": "https://raw.githubusercontent.com/mizhm/vbook-extensions/131940f953e73234b599dad143c68fcca8c6828d/ihuaben/plugin.zip",
+    "dir": "ihuaben",
+    "upstream_sha256": "056a0ce5b55d1f3a926fab64a265c812aa41f5a95a121244c6d9c9d0d78b1da0"
+  },
+  "kanunu8": {
+    "upstream": "dat-bi/ext-vbook",
+    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+    "version": 4,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/kanunu8/plugin.zip",
+    "dir": "kanunu8",
+    "upstream_sha256": "a2aa6a657fd90bf47d6bd7aa9fed7b4c3434b26cce47c538bfe31b387102d443"
+  },
+  "NiaCG": {
+    "upstream": "ustaezav/vbook-ext",
+    "commit": "692badb61fa64df0660a6f88bc7dc36ea9296eaf",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/692badb61fa64df0660a6f88bc7dc36ea9296eaf/niacg-comic/plugin.zip",
+    "dir": "niacg",
+    "upstream_sha256": "0ab8aaef093ec2f2a2e763f2fbcfa16a20fcec10581883bcbe0e0db583ab14e8"
+  },
+  "Omega Scans [EN]": {
+    "upstream": "lethituyen/vbooks-extension",
+    "commit": "72439ef47fd6aabb0372db1b1763cf8a1e4d8340",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/lethituyen/vbooks-extension/72439ef47fd6aabb0372db1b1763cf8a1e4d8340/omegascans/plugin.zip",
+    "dir": "omega-scans-en",
+    "upstream_sha256": "78ba971c986638d6d6a6b7b0146ead8e36421c72054d373ae238297a6dbff7d5"
   }
 }
