@@ -2,52 +2,82 @@
   "po18gv": {
     "upstream": "Moleys/vbook-ext",
     "commit": "8830dfc30d8e667f5643a1c2450fc17b35ac14ac",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Moleys/vbook-ext/8830dfc30d8e667f5643a1c2450fc17b35ac14ac/po18gv/plugin.zip",
+    "dir": "po18gv",
+    "upstream_sha256": "a7624bff45331bf92c2d4891a0c9a9e2f3178669317e7400f6e8a7a68059d70c"
   },
   "Koanchay": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 12
+    "version": 12,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/koanchay/plugin.zip",
+    "dir": "koanchay",
+    "upstream_sha256": "bbb68648656200fb5058845695080eff21001a6f1e5fd2f505da78fd9e96ac2b"
   },
   "xyushu5": {
     "upstream": "dat-bi/ext-vbook",
     "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/xyushu5/plugin.zip",
+    "dir": "xyushu5",
+    "upstream_sha256": "f1b745f7d0215d06a33e9dcf2834d3fcc6289ae648129904da8ae599caaa071b"
   },
   "sinodan": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 2
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/sinodan.zip",
+    "dir": "sinodan",
+    "upstream_sha256": "69b6e0e34641b54ea38bd8b6486a2b2bb1dc910481f174c73fee5023bb4d9bda"
   },
   "h528": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/h528.zip",
+    "dir": "h528",
+    "upstream_sha256": "e0ed9875ad221a681b802ae539120ad5d4e518a13d220081db9a13af2a785120"
   },
   "AAHHSS": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/aahhss.zip",
+    "dir": "aahhss",
+    "upstream_sha256": "09818bf5089f71187571823b1d156c4484e4856281dd7bd6beebd28f3e96f20f"
   },
   "8xsk": {
     "upstream": "dat-bi/ext-vbook",
     "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/8xsk/plugin.zip",
+    "dir": "8xsk",
+    "upstream_sha256": "08b73061a0ff2cda1ab9d5c747462577b36d5cdfda266c8a2209edee40056d90"
   },
   "Chất Xám": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/chatxam.zip",
+    "dir": "chat-xam",
+    "upstream_sha256": "78a98414bc5caa432e0fa0b95890b320fcbc3df8353caaedf47335a87e19ffab"
   },
   "Đọc Truyện Full": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/doctruyenfull.zip",
+    "dir": "oc-truyen-full",
+    "upstream_sha256": "552420cb3be494c78d1f68e91cb2a35138389b760dd7a2f6fba5a623b1618b78"
   },
   "Chivi": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 24
+    "version": 24,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/chivi/plugin.zip",
+    "dir": "chivi",
+    "upstream_sha256": "7fd237467cf2f65f66b4e4c41c7ed61e88e443a1b2eb044edb5f80a30b09d1a4"
   },
   "iSach": {
     "upstream": "Darkrai9x/vbook-extensions",
@@ -57,291 +87,465 @@
   "qimao - repo Đường đen": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 46
+    "version": 46,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/Novel_Zh/qimao/plugin.zip",
+    "dir": "qimao-repo-uong-en",
+    "upstream_sha256": "44f3ff3194cdf863e5ed8b941cf5e2e59a85236f54d4d57b3e81887d3d004bc9"
   },
   "Viblo": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 8
+    "version": 8,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/VN_news/viblo/plugin.zip",
+    "dir": "viblo",
+    "upstream_sha256": "fd56e2ad5ead1ecc29b3ad4096a03546acf74211adefa3b52191a16a0e4fdfcd"
   },
   "69书吧": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 2
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/Novel_Zh/69shuxyz/plugin.zip",
+    "dir": "69",
+    "upstream_sha256": "7b43621a5c3d095638d006a5e91a5972657abdcbf9514e56d190a13f9c0e30ce"
   },
   "QuyKhu": {
     "upstream": "kychitoge/vbook-ext",
     "commit": "999a322ca446b7edcb7a585f0809e014aaa4c9b8",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/kychitoge/vbook-ext/999a322ca446b7edcb7a585f0809e014aaa4c9b8/extensions/novel/kychi_quykhu/plugin.zip",
+    "dir": "quykhu",
+    "upstream_sha256": "2a3f00e6e5d90af612bcf45f5b2682ed5cb029aceb29beeb5e6e4854b1ac8e9e"
   },
   "MTC": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 51
+    "version": 51,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/metruyenchu/plugin.zip",
+    "dir": "mtc",
+    "upstream_sha256": "ce012e884a9bedf7678d0a9e4d61d6b2b8d82c8be2b21015628676e4fec7008b"
   },
   "Truyện Full": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 15
+    "version": 15,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenfull/plugin.zip",
+    "dir": "truyen-full",
+    "upstream_sha256": "369881c5f3c9480dd6695496340eff81c61f171be8b3283f966c8690e2b49289"
   },
   "Wattpad": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/wattpad/plugin.zip",
+    "dir": "wattpad",
+    "upstream_sha256": "51e350c3f58946b514acd48d8aebbcb4310dd7aaa457925c72d7bce304dfc825"
   },
   "Wiki Dịch": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 29
+    "version": 29,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/wikidich/plugin.zip",
+    "dir": "wiki-dich",
+    "upstream_sha256": "c02dd71270b3e4ef21bfbb786a9a3c74c4abbe5340ca08d9eee3ada4d6ae6177"
   },
   "69shu - repo Đường đen": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 55
+    "version": 55,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/FixedDomain/69shu/plugin.zip",
+    "dir": "69shu-repo-uong-en",
+    "upstream_sha256": "a5c70bf15f5a75e6938e51bf91823182cb38a94d695bdffc8f003edc658dc69f"
   },
   "czbooks - repo Đường đen": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 5
+    "version": 5,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/Novel_Zh/czbooks/plugin.zip",
+    "dir": "czbooks-repo-uong-en",
+    "upstream_sha256": "199c473a4ab995e199b5cc19fe5512a209bfd6b7a4c30d88940f1b98c37d58a0"
   },
   "quanben - repo Đường đen": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 5
+    "version": 5,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/FixedDomain/quanben/plugin.zip",
+    "dir": "quanben-repo-uong-en",
+    "upstream_sha256": "33e376b27453e8aa39cca9bddeb6aa76ac7cc56d7907de340bb3165646737371"
   },
   "MangaDex": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/mangadex/plugin.zip",
+    "dir": "mangadex",
+    "upstream_sha256": "f69f1c05ad156e502ebf6381f5b31076205a6885233527d9415ae38d40f0c871"
   },
   "[APP] Wikidich": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 11
+    "version": 11,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/wikidich-app/plugin.zip",
+    "dir": "app-wikidich",
+    "upstream_sha256": "45df8be3ad327390904dbfdb8cc166fe103e717f1871e9b3491843e9165a329f"
   },
   "Bàn Long": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 8
+    "version": 8,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/banlong/plugin.zip",
+    "dir": "ban-long",
+    "upstream_sha256": "0e7350a3266a0a4b2e1f00997d9c3cd104914abdfe0df9f016ff390134b98b1a"
   },
   "Cứu Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 5
+    "version": 5,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/cuutruyen/plugin.zip",
+    "dir": "cuu-truyen",
+    "upstream_sha256": "4177e4a9c041c63d02e55b2c4a58afd48977483d93edcf014c1a86ae4ff8ec70"
   },
   "TruyenHayVN": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 4
+    "version": 4,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenhayvn/plugin.zip",
+    "dir": "truyenhayvn",
+    "upstream_sha256": "44909f64726a4df15d62ec972de84afdae8f063120089c76f785042e00f6538d"
   },
   "D Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 8
+    "version": 8,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/webtruyen/plugin.zip",
+    "dir": "d-truyen",
+    "upstream_sha256": "ad120fb0eb35766305a1e1280fe394c3e1397bfa305e2c68ce5459fb2e4f2e37"
   },
   "Truyện QQ": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 25
+    "version": 25,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenqq/plugin.zip",
+    "dir": "truyen-qq",
+    "upstream_sha256": "9cd66bf9c328feade65cf61ca1cd6a4db8b0820a34481682dc5deaa8a67f0868"
   },
   "Tinh Linh": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/Novel_VN/tinhlinh/plugin.zip",
+    "dir": "tinh-linh",
+    "upstream_sha256": "13c7b0925372c7d21894b0aaca0320a1e83591838c1359bdc366b6ccca262982"
   },
   "Net Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 32
+    "version": 32,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/nettruyen/plugin.zip",
+    "dir": "net-truyen",
+    "upstream_sha256": "ea1e39cdb72eeae6c3095ec26119bc35a1d9b1afb967b744c53945b585146de4"
   },
   "Xbanxia - repo Đường đen": {
     "upstream": "duongden/vbook",
     "commit": "5ec3198dedbe44acc902d0b023bf722ebf5ae9fa",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/duongden/vbook/5ec3198dedbe44acc902d0b023bf722ebf5ae9fa/FixedDomain/xbanxia/plugin.zip",
+    "dir": "xbanxia-repo-uong-en",
+    "upstream_sha256": "e168b2bde1e3cbef2186db262e88e158baf6b1e54c62da6eab88f6d576c5c565"
   },
   "po18": {
     "upstream": "BaoBao666888/ext-vbook-w",
     "commit": "f1724032b72fc3acc3827e734cee51805a250ad6",
-    "version": 10
+    "version": 10,
+    "upstream_path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/f1724032b72fc3acc3827e734cee51805a250ad6/po18_reader/plugin.zip",
+    "dir": "po18",
+    "upstream_sha256": "aac22694e6a47f175de106183abaae6b890f74cb428cd3c00251044388198fc5"
   },
   "cosplaytele": {
     "upstream": "gh369-639/vbook-ext-public",
     "commit": "66fd5f1cb64397236bb736839058f10253df5311",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/gh369-639/vbook-ext-public/66fd5f1cb64397236bb736839058f10253df5311/cosplaytele/plugin.zip",
+    "dir": "cosplaytele",
+    "upstream_sha256": "919bfd2944cddd851c333b26c6addd622de75df756acab4948f8e2d6dd844c1c"
   },
   "alicesw": {
-    "upstream": "dat-bi/ext-vbook",
-    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 13
+    "upstream": "gh369-639/vbook-ext-public",
+    "commit": "66fd5f1cb64397236bb736839058f10253df5311",
+    "version": 46,
+    "upstream_path": "https://raw.githubusercontent.com/gh369-639/vbook-ext-public/66fd5f1cb64397236bb736839058f10253df5311/alicesw/plugin.zip",
+    "dir": "alicesw",
+    "upstream_sha256": "c3d0778f9c3733c67770d27ec9b6099ecf11156dc8b9e8b7df33b0fbc034db58"
   },
   "Tiểu Bạch TV": {
     "upstream": "dat-bi/ext-vbook",
     "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/Ti%E1%BB%83u%20B%E1%BA%A1ch%20TV/plugin.zip",
+    "dir": "tieu-bach-tv",
+    "upstream_sha256": "c5e2a5b3dba0a62c6e91563e451adbdbe6b91562a187b8cdc519c44332892689"
   },
   "18mh": {
     "upstream": "dat-bi/ext-vbook",
     "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/18mh/plugin.zip",
+    "dir": "18mh",
+    "upstream_sha256": "4985c7f4447a97a0a3d8ac9e9c0b61b716fad465a0a11232432e8d555efe6db9"
   },
   "Hako Novel": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 13
+    "version": 13,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/hako/plugin.zip",
+    "dir": "hako-novel",
+    "upstream_sha256": "7c2aba6af58d3632a7a345131c92cb12ffe2e5a7b1c292350ad448132785dd87"
   },
   "nHentai": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/nhentai/plugin.zip",
+    "dir": "nhentai",
+    "upstream_sha256": "71f7bdf8db470fb878647fffbead342768253e4a6a3c48b4c5e8253e3ef57e59"
   },
   "ranwen": {
     "upstream": "dat-bi/ext-vbook",
     "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/ranwen/plugin.zip",
+    "dir": "ranwen",
+    "upstream_sha256": "992656c48d14621bf576773ad2c214fc84b48f4a922fe59c4fcb0913f90a4ca5"
   },
   "qubook": {
     "upstream": "dat-bi/ext-vbook",
     "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 2
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/qubook/plugin.zip",
+    "dir": "qubook",
+    "upstream_sha256": "1438443e6c616643d3a46fca23625d39fb064d56037d502165e80cacf9793e44"
   },
   "pixiv": {
     "upstream": "Moleys/vbook-ext",
     "commit": "8830dfc30d8e667f5643a1c2450fc17b35ac14ac",
-    "version": 4
+    "version": 4,
+    "upstream_path": "https://raw.githubusercontent.com/Moleys/vbook-ext/8830dfc30d8e667f5643a1c2450fc17b35ac14ac/pixiv/plugin.zip",
+    "dir": "pixiv",
+    "upstream_sha256": "fa1ca92ea096ce231dfabe0003185947dca4a7343bbfbd3de22e6ad606caf495"
   },
   "biqugezz": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/biqugezz.zip",
+    "dir": "biqugezz",
+    "upstream_sha256": "f41272aa7a497eef342dfb2010cbad0a747c09f76cd730031c162db43a593f7d"
   },
   "Bạch Ngọc Sách": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 14
+    "version": 14,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/bachngocsach/plugin.zip",
+    "dir": "bach-ngoc-sach",
+    "upstream_sha256": "508c0d0c6488d8d9e76ff96eaee61d9ac9886c5b7eb8bfcfc940a095a5f6f680"
   },
   "Gác Sách": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 9
+    "version": 9,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/gacsach/plugin.zip",
+    "dir": "gac-sach",
+    "upstream_sha256": "527edf0d18bf8ca2861bd12f25ceb4f1c8611995fd4d1a8d138a18b292a0a6f3"
   },
   "Mê Truyện Chữ VN": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 5
+    "version": 5,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/MeTruyenChu.zip",
+    "dir": "me-truyen-chu-vn",
+    "upstream_sha256": "e5bc3de1f98db5ffaad35b42ed3d7634ef84604abbe79c7dd6ceddcc5a7d2721"
   },
   "Tàng Thư Viện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 11
+    "version": 11,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/tangthuvien/plugin.zip",
+    "dir": "tang-thu-vien",
+    "upstream_sha256": "9f8cf71a3ad24af18f102d1771d24904c5d5e66389da94020350b6b1f022f141"
   },
   "Zing Truyện": {
     "upstream": "SoulGodEve9x9/Vbook-ext",
     "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/zingtruyen.zip",
+    "dir": "zing-truyen",
+    "upstream_sha256": "31e7b12c0164017a81e9022dc289eb1ffa1035b3a948e76945f3ee0b2efd956d"
   },
   "Truyện YY": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 15
+    "version": 15,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenyy/plugin.zip",
+    "dir": "truyen-yy",
+    "upstream_sha256": "86d3dda780e4348fd6adecf404dc47969cb2bd888f185eb3eef6981a451f6d33"
   },
   "Truyện Chữ": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenchu/plugin.zip",
+    "dir": "truyen-chu",
+    "upstream_sha256": "a117e0bab8c25b6846a7bee520ba8fc1e3e075a33dc757ef4ba4441c83903c83"
   },
   "Thích Đọc Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 7
+    "version": 7,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/thichdoctruyen/plugin.zip",
+    "dir": "thich-oc-truyen",
+    "upstream_sha256": "1ff89d124a99d4f5287d031a9d4ac47ac0bbe58cd3ddd005f4e3884dab0aecf5"
   },
   "HentaiVN": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 28
+    "version": 28,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/hentaivn/plugin.zip",
+    "dir": "hentaivn",
+    "upstream_sha256": "a22d5cb5b1a123e8171c323d1d36176b1856faf4f3eb8dcbe6e1b06b4aa124d1"
   },
   "vTruyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 10
+    "version": 10,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/vtruyen/plugin.zip",
+    "dir": "vtruyen",
+    "upstream_sha256": "8216bb7c5e6bf00ef6a39701c32dfcb12a19b257a4fcd9a4e64568e261242aa9"
   },
   "Sáng Tác Việt": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 7
+    "version": 7,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/sangtacviet/plugin.zip",
+    "dir": "sang-tac-viet",
+    "upstream_sha256": "70dab57fb05f3ed5b0381dffaadab629182dc3e681a554fc95b0abc2d9995517"
   },
   "TruyệnCV": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyencv/plugin.zip",
+    "dir": "truyencv",
+    "upstream_sha256": "31e9ae591ff1ec99432d4278c53799864fd6c318aacb74e7067d896c0e05c7f8"
   },
   "SS Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/sstruyen/plugin.zip",
+    "dir": "ss-truyen",
+    "upstream_sha256": "5bbf5355cd8920412ca9f8087ce623358061deb348acae7d1c910303e7564b58"
   },
   "LightNovel Reader": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 4
+    "version": 4,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/lightnovelreader/plugin.zip",
+    "dir": "lightnovel-reader",
+    "upstream_sha256": "b220c94199b02d4023248ebca8b255feffbdfdc352ccabcf348b6dba1ce2b6f9"
   },
   "TruyenVN": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 52
+    "version": 52,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenvn/plugin.zip",
+    "dir": "truyenvn",
+    "upstream_sha256": "f43430d0e593630d12a7ad6abf3efde22c2e58c44866128ed53fc0328c365192"
   },
   "Say Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 7
+    "version": 7,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/saytruyen/plugin.zip",
+    "dir": "say-truyen",
+    "upstream_sha256": "0d5804ca024b45f91dbceb5aa02b7c526134f4f93f75bba06c9fd992ad2c1b2d"
   },
   "QManga": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 9
+    "version": 9,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/qmanga/plugin.zip",
+    "dir": "qmanga",
+    "upstream_sha256": "e56b9a7f9069c2f5b6bb294a944300fa0fed27bd7be1ff67a298130e12bdb700"
   },
   "TruyệnHD": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 14
+    "version": 14,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenhd/plugin.zip",
+    "dir": "truyenhd",
+    "upstream_sha256": "7fcd66aba4e51a3cb8b5163ddfe708d06c8f4e3963ede549eb10bb0caa46d980"
   },
   "ReadManga.Org": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 1
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/readmanga/plugin.zip",
+    "dir": "readmanga-org",
+    "upstream_sha256": "46c450a90e05eb96ee558bae1204aada13e6354012ac4f41aa1dfacd7b8f33f0"
   },
   "Ngôn Phong": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/ngonphong/plugin.zip",
+    "dir": "ngon-phong",
+    "upstream_sha256": "7ac2a7ac2d3fcec9792bf8c4ad2d1b027a07a9fdd178dd07c20a7b1e5c2df022"
   },
   "Hentai2Read": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 2
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/hentai2read/plugin.zip",
+    "dir": "hentai2read",
+    "upstream_sha256": "ae09698732c55b9fd026752153314e8571f60e76a5473f146f03998fe0e96762"
   },
   "Mê Đọc Truyện Tranh": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/medoctruyentranh/plugin.zip",
+    "dir": "me-oc-truyen-tranh",
+    "upstream_sha256": "b144c11ae74fe040242260f5e350e943d96726b7f20cec347fc573b8e3c47699"
   },
   "Mê Đọc Truyện Chữ": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 3
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/medoctruyenchu/plugin.zip",
+    "dir": "me-oc-truyen-chu",
+    "upstream_sha256": "35837122c5b1b4d5e37d2b9677afd754e263bdda9b8c6662bf7aa2c208a13991"
   },
   "Blog Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 7
+    "version": 7,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/blogtruyen/plugin.zip",
+    "dir": "blog-truyen",
+    "upstream_sha256": "31b3e7370594820e7500f669e7cbf1d82fda03ee5bc32b19a19999eb0b92fc9b"
   },
   "Sàn Truyện": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 2
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/santruyen/plugin.zip",
+    "dir": "san-truyen",
+    "upstream_sha256": "4053ce65663052d3760ca931db4227c968bf0abbfc38995f8a4ed158cea5d38f"
   },
   "TruyệnTR": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 6
+    "version": 6,
+    "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyentr/plugin.zip",
+    "dir": "truyentr",
+    "upstream_sha256": "7b8d831e3a506f81bf83f0aad02b240a3ec0d0c120101a7119d3a890dadba1ba"
   }
 }
