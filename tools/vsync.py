@@ -14,7 +14,7 @@ TAG = "Yellowduckcircle"
 OWN = "https://raw.githubusercontent.com/%s/extension/main" % TAG
 MAN = os.path.join(ROOT, "plugin.json")
 LOCK = os.path.join(ROOT, "lock.json")
-SKIP_BUILD = {"Bing TTS (retry)", "iSach", "sinodan", "Truyện Full"}   # ban sua tay, khong dong lai tu goc
+SKIP_BUILD = {"Bing TTS (retry)", "iSach", "sinodan", "Truyện Full", "Xbanxia"}   # ban sua tay, khong dong lai tu goc
 
 
 def curl(args, tries=3):

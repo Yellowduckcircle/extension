@@ -83,7 +83,8 @@
   "iSach": {
     "upstream": "Darkrai9x/vbook-extensions",
     "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
-    "version": 2
+    "version": 4,
+    "local_patch": true
   },
   "qimao - repo Đường đen": {
     "upstream": "duongden/vbook",
@@ -287,12 +288,12 @@
     "upstream_sha256": "c5e2a5b3dba0a62c6e91563e451adbdbe6b91562a187b8cdc519c44332892689"
   },
   "18mh": {
-    "upstream": "dat-bi/ext-vbook",
-    "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
-    "version": 3,
-    "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/18mh/plugin.zip",
+    "upstream": "lynxdarealest/vbook-ext",
+    "commit": "6589747487377e307018e414dfd24eeaa92ef961",
+    "version": 4,
+    "upstream_path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/6589747487377e307018e414dfd24eeaa92ef961/18mh/plugin.zip",
     "dir": "18mh",
-    "upstream_sha256": "4985c7f4447a97a0a3d8ac9e9c0b61b716fad465a0a11232432e8d555efe6db9"
+    "upstream_sha256": "2536c5ad474a94a96f4f11229ff388f2a0f500f6f6b2e8fef6ecf4841e0834c8"
   },
   "Hako Novel": {
     "upstream": "Darkrai9x/vbook-extensions",
@@ -817,10 +818,11 @@
   "Xbanxia": {
     "upstream": "b3x0m/vbook-ext",
     "commit": "d8fb10edfe49f72e365d38a5e2bbb49310a7042e",
-    "version": 1,
+    "version": 2,
     "upstream_path": "https://raw.githubusercontent.com/b3x0m/vbook-ext/d8fb10edfe49f72e365d38a5e2bbb49310a7042e/xbanxia/plugin.zip",
     "dir": "xbanxia",
-    "upstream_sha256": "090a0fd872743a70f50cc418ae5e6a3796e5f0c8311d769ddcb27b49bc4cd986"
+    "upstream_sha256": "090a0fd872743a70f50cc418ae5e6a3796e5f0c8311d769ddcb27b49bc4cd986",
+    "local_patch": true
   },
   "20xs": {
     "upstream": "lethituyen/vbooks-extension",
