@@ -1,0 +1,730 @@
+[
+  {
+    "name": "po18gv",
+    "category": "empty",
+    "reason": "muc luc rong (sách mẫu 125906 trống HTML)",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "po18gv",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/po18gv/plugin.zip",
+      "version": 1,
+      "source": "https://www.po18gv.vip",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/po18gv/icon.png",
+      "description": "Đọc truyện trên trang http://www.po18gv.vip",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    "lock": {
+      "upstream": "Moleys/vbook-ext",
+      "commit": "8830dfc30d8e667f5643a1c2450fc17b35ac14ac",
+      "version": 1,
+      "upstream_path": "https://raw.githubusercontent.com/Moleys/vbook-ext/8830dfc30d8e667f5643a1c2450fc17b35ac14ac/po18gv/plugin.zip",
+      "dir": "po18gv",
+      "upstream_sha256": "a7624bff45331bf92c2d4891a0c9a9e2f3178669317e7400f6e8a7a68059d70c"
+    }
+  },
+  {
+    "name": "xyushu5",
+    "category": "parked",
+    "reason": "Tên miền m.xyushu5.com bị park ParkLogic",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "xyushu5",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xyushu5/plugin.zip",
+      "version": 3,
+      "source": "https://m.xyushu5.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/xyushu5/icon.png",
+      "description": "Đọc truyện trên trang https://www.xyushu5.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    "lock": {
+      "upstream": "dat-bi/ext-vbook",
+      "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+      "version": 3,
+      "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/xyushu5/plugin.zip",
+      "dir": "xyushu5",
+      "upstream_sha256": "f1b745f7d0215d06a33e9dcf2834d3fcc6289ae648129904da8ae599caaa071b"
+    }
+  },
+  {
+    "name": "AAHHSS",
+    "category": "dead",
+    "reason": "list: HTTP 0",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "AAHHSS",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/aahhss/plugin.zip",
+      "version": 3,
+      "source": "https://aahhss.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/aahhss/icon.png",
+      "description": "",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    "lock": {
+      "upstream": "SoulGodEve9x9/Vbook-ext",
+      "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
+      "version": 3,
+      "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/aahhss.zip",
+      "dir": "aahhss",
+      "upstream_sha256": "09818bf5089f71187571823b1d156c4484e4856281dd7bd6beebd28f3e96f20f"
+    }
+  },
+  {
+    "name": "8xsk",
+    "category": "blocked",
+    "reason": "HTTP 403 Forbidden",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "8xsk",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/8xsk/plugin.zip",
+      "version": 1,
+      "source": "http://www.8xsk.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/8xsk/icon.png",
+      "description": "Đọc truyện trên trang http://www.8xsk.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    "lock": {
+      "upstream": "dat-bi/ext-vbook",
+      "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+      "version": 1,
+      "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/8xsk/plugin.zip",
+      "dir": "8xsk",
+      "upstream_sha256": "08b73061a0ff2cda1ab9d5c747462577b36d5cdfda266c8a2209edee40056d90"
+    }
+  },
+  {
+    "name": "Chất Xám",
+    "category": "missing_script_dead",
+    "reason": "Thiếu src/search.js + DNS chatxam.info chết",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Chất Xám",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chat-xam/plugin.zip",
+      "version": 1,
+      "source": "https://chatxam.info/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chat-xam/icon.png",
+      "description": "",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "SoulGodEve9x9/Vbook-ext",
+      "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
+      "version": 1,
+      "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/chatxam.zip",
+      "dir": "chat-xam",
+      "upstream_sha256": "78a98414bc5caa432e0fa0b95890b320fcbc3df8353caaedf47335a87e19ffab"
+    }
+  },
+  {
+    "name": "Đọc Truyện Full",
+    "category": "dead",
+    "reason": "list: HTTP 0 (đã có Truyện Full v16 OK)",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Đọc Truyện Full",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/oc-truyen-full/plugin.zip",
+      "version": 1,
+      "source": "https://doctruyenchufull.org/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/oc-truyen-full/icon.png",
+      "description": "Bản chính thức của Đọc Truyện Full",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "SoulGodEve9x9/Vbook-ext",
+      "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
+      "version": 1,
+      "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/doctruyenfull.zip",
+      "dir": "oc-truyen-full",
+      "upstream_sha256": "552420cb3be494c78d1f68e91cb2a35138389b760dd7a2f6fba5a623b1618b78"
+    }
+  },
+  {
+    "name": "Chivi",
+    "category": "dead",
+    "reason": "chivi.app timeout (15s)",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Chivi",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chivi/plugin.zip",
+      "version": 24,
+      "source": "https://chivi.app",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/chivi/icon.png",
+      "description": "Đọc truyện trên trang Chivi (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 24,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/chivi/plugin.zip",
+      "dir": "chivi",
+      "upstream_sha256": "7fd237467cf2f65f66b4e4c41c7ed61e88e443a1b2eb044edb5f80a30b09d1a4"
+    }
+  },
+  {
+    "name": "Net Truyện",
+    "category": "dead_has_alt",
+    "reason": "nettruyenvv.com HTTP 0; có bản encrypt sống nettruyenviet10.com (Will Sun v2)",
+    "alt_candidate": "https://nettruyenviet10.com",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Net Truyện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/net-truyen/plugin.zip",
+      "version": 32,
+      "source": "https://www.nettruyenvv.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/net-truyen/icon.png",
+      "description": "Đọc truyện trên trang Net Truyện (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 32,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/nettruyen/plugin.zip",
+      "dir": "net-truyen",
+      "upstream_sha256": "ea1e39cdb72eeae6c3095ec26119bc35a1d9b1afb967b744c53945b585146de4"
+    }
+  },
+  {
+    "name": "ranwen",
+    "category": "dead",
+    "reason": "list: HTTP 0",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "ranwen",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ranwen/plugin.zip",
+      "version": 3,
+      "source": "http://www.ranwen.la",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ranwen/icon.png",
+      "description": "Đọc truyện trên trang http://www.ranwen.la",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    "lock": {
+      "upstream": "dat-bi/ext-vbook",
+      "commit": "2f27df3f90e83acbe6fed4ae13c8728ee85c679b",
+      "version": 3,
+      "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/ranwen/plugin.zip",
+      "dir": "ranwen",
+      "upstream_sha256": "992656c48d14621bf576773ad2c214fc84b48f4a922fe59c4fcb0913f90a4ca5"
+    }
+  },
+  {
+    "name": "Gác Sách",
+    "category": "parked",
+    "reason": "Tên miền gacsach.org bị park ParkLogic",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Gác Sách",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/gac-sach/plugin.zip",
+      "version": 9,
+      "source": "https://gacsach.org",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/gac-sach/icon.png",
+      "description": "Đọc truyện trên trang Gác Sách (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 9,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/gacsach/plugin.zip",
+      "dir": "gac-sach",
+      "upstream_sha256": "527edf0d18bf8ca2861bd12f25ceb4f1c8611995fd4d1a8d138a18b292a0a6f3"
+    }
+  },
+  {
+    "name": "Tàng Thư Viện",
+    "category": "dead",
+    "reason": "Đã đóng bản web giữa 2026 (tangthuvien.vip chỉ là trang tải app)",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Tàng Thư Viện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/tang-thu-vien/plugin.zip",
+      "version": 11,
+      "source": "https://tangthuvien.net",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/tang-thu-vien/icon.png",
+      "description": "Đọc truyện trên trang Tàng Thư Viện (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 11,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/tangthuvien/plugin.zip",
+      "dir": "tang-thu-vien",
+      "upstream_sha256": "9f8cf71a3ad24af18f102d1771d24904c5d5e66389da94020350b6b1f022f141"
+    }
+  },
+  {
+    "name": "Zing Truyện",
+    "category": "missing_script_dead",
+    "reason": "Thiếu src/search.js + HTTP 000 (zingtruyen.store cũng HTTP 000)",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Zing Truyện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/zing-truyen/plugin.zip",
+      "version": 1,
+      "source": "https://zingtruyen.site/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/zing-truyen/icon.png",
+      "description": "Bản chính thức của ZingTruyen",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "SoulGodEve9x9/Vbook-ext",
+      "commit": "245255f7b68d56ce5564adfd5eb8015e1d4c4ce3",
+      "version": 1,
+      "upstream_path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/245255f7b68d56ce5564adfd5eb8015e1d4c4ce3/zingtruyen.zip",
+      "dir": "zing-truyen",
+      "upstream_sha256": "31e7b12c0164017a81e9022dc289eb1ffa1035b3a948e76945f3ee0b2efd956d"
+    }
+  },
+  {
+    "name": "Truyện YY",
+    "category": "dead",
+    "reason": "truyenyy.xyz/com/co đều timeout",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Truyện YY",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-yy/plugin.zip",
+      "version": 15,
+      "source": "https://truyenyy.xyz",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-yy/icon.png",
+      "description": "Đọc truyện trên trang Truyện YY (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 15,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenyy/plugin.zip",
+      "dir": "truyen-yy",
+      "upstream_sha256": "86d3dda780e4348fd6adecf404dc47969cb2bd888f185eb3eef6981a451f6d33"
+    }
+  },
+  {
+    "name": "Truyện Chữ",
+    "category": "dead",
+    "reason": "list: HTTP 0",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Truyện Chữ",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-chu/plugin.zip",
+      "version": 6,
+      "source": "https://metruyenchu.vn",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-chu/icon.png",
+      "description": "Đọc truyện trên trang Truyện Chữ (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 6,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenchu/plugin.zip",
+      "dir": "truyen-chu",
+      "upstream_sha256": "a117e0bab8c25b6846a7bee520ba8fc1e3e075a33dc757ef4ba4441c83903c83"
+    }
+  },
+  {
+    "name": "HentaiVN",
+    "category": "dead_has_alt",
+    "reason": "hentaihvn.tv HTTP 0; có bản encrypt sống hentaivnreal.com (Will Sun v3)",
+    "alt_candidate": "https://hentaivnreal.com",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "HentaiVN",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hentaivn/plugin.zip",
+      "version": 28,
+      "source": "https://hentaihvn.tv",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hentaivn/icon.png",
+      "description": "Đọc truyện trên trang HentaiVN (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 28,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/hentaivn/plugin.zip",
+      "dir": "hentaivn",
+      "upstream_sha256": "a22d5cb5b1a123e8171c323d1d36176b1856faf4f3eb8dcbe6e1b06b4aa124d1"
+    }
+  },
+  {
+    "name": "SS Truyện",
+    "category": "parked",
+    "reason": "sstruyen.com bị park ParkLogic; sstruyen.vn/com.vn HTTP 000",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "SS Truyện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ss-truyen/plugin.zip",
+      "version": 6,
+      "source": "https://sstruyen.vn",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ss-truyen/icon.png",
+      "description": "Đọc truyện trên trang SS Truyện (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 6,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/sstruyen/plugin.zip",
+      "dir": "ss-truyen",
+      "upstream_sha256": "5bbf5355cd8920412ca9f8087ce623358061deb348acae7d1c910303e7564b58"
+    }
+  },
+  {
+    "name": "LightNovel Reader",
+    "category": "dead",
+    "reason": "list: HTTP 0",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "LightNovel Reader",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/lightnovel-reader/plugin.zip",
+      "version": 4,
+      "source": "https://readlightnovel.app",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/lightnovel-reader/icon.png",
+      "description": "Read novel (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 4,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/lightnovelreader/plugin.zip",
+      "dir": "lightnovel-reader",
+      "upstream_sha256": "b220c94199b02d4023248ebca8b255feffbdfdc352ccabcf348b6dba1ce2b6f9"
+    }
+  },
+  {
+    "name": "Say Truyện",
+    "category": "dead",
+    "reason": "list: HTTP 0",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Say Truyện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/say-truyen/plugin.zip",
+      "version": 7,
+      "source": "https://saytruyenhay.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/say-truyen/icon.png",
+      "description": "Đọc truyện trên trang Say Truyện (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 7,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/saytruyen/plugin.zip",
+      "dir": "say-truyen",
+      "upstream_sha256": "0d5804ca024b45f91dbceb5aa02b7c526134f4f93f75bba06c9fd992ad2c1b2d"
+    }
+  },
+  {
+    "name": "QManga",
+    "category": "dead",
+    "reason": "list: net",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "QManga",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/qmanga/plugin.zip",
+      "version": 9,
+      "source": "https://qmanga8.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/qmanga/icon.png",
+      "description": "Đọc truyện trên trang QManga (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 9,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/qmanga/plugin.zip",
+      "dir": "qmanga",
+      "upstream_sha256": "e56b9a7f9069c2f5b6bb294a944300fa0fed27bd7be1ff67a298130e12bdb700"
+    }
+  },
+  {
+    "name": "TruyệnHD",
+    "category": "dead",
+    "reason": "tên miền chuyển hướng / không kết nối",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "TruyệnHD",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyenhd/plugin.zip",
+      "version": 14,
+      "source": "https://truyenhdt.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyenhd/icon.png",
+      "description": "Đọc truyện trên trang TruyệnHD",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 14,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyenhd/plugin.zip",
+      "dir": "truyenhd",
+      "upstream_sha256": "7fcd66aba4e51a3cb8b5163ddfe708d06c8f4e3963ede549eb10bb0caa46d980"
+    }
+  },
+  {
+    "name": "ReadManga.Org",
+    "category": "empty",
+    "reason": "trang 114 byte rỗng",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "ReadManga.Org",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/readmanga-org/plugin.zip",
+      "version": 1,
+      "source": "https://readmanga.org",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/readmanga-org/icon.png",
+      "description": "Read manga (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 1,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/readmanga/plugin.zip",
+      "dir": "readmanga-org",
+      "upstream_sha256": "46c450a90e05eb96ee558bae1204aada13e6354012ac4f41aa1dfacd7b8f33f0"
+    }
+  },
+  {
+    "name": "Ngôn Phong",
+    "category": "parked",
+    "reason": "Tên miền ngonphong.com bị park ParkLogic",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Ngôn Phong",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ngon-phong/plugin.zip",
+      "version": 3,
+      "source": "https://www.ngonphong.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/ngon-phong/icon.png",
+      "description": "Đọc truyện trên trang ngonphong.com (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 3,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/ngonphong/plugin.zip",
+      "dir": "ngon-phong",
+      "upstream_sha256": "7ac2a7ac2d3fcec9792bf8c4ad2d1b027a07a9fdd178dd07c20a7b1e5c2df022"
+    }
+  },
+  {
+    "name": "Hentai2Read",
+    "category": "blocked",
+    "reason": "HTTP 403",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Hentai2Read",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hentai2read/plugin.zip",
+      "version": 2,
+      "source": "https://hentai2read.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/hentai2read/icon.png",
+      "description": "Đọc truyện trên trang Hentai2read.com",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 2,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/hentai2read/plugin.zip",
+      "dir": "hentai2read",
+      "upstream_sha256": "ae09698732c55b9fd026752153314e8571f60e76a5473f146f03998fe0e96762"
+    }
+  },
+  {
+    "name": "Mê Đọc Truyện Tranh",
+    "category": "dead_has_alt",
+    "reason": "medoctruyentranh.net HTTP 0; có bản encrypt sống medoctruyen.vn (ivanzzz v5)",
+    "alt_candidate": "https://medoctruyen.vn/",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Mê Đọc Truyện Tranh",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/me-oc-truyen-tranh/plugin.zip",
+      "version": 3,
+      "source": "https://www.medoctruyentranh.net",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/me-oc-truyen-tranh/icon.png",
+      "description": "Đọc truyện trên trang Mê Đọc Truyện Tranh (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 3,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/medoctruyentranh/plugin.zip",
+      "dir": "me-oc-truyen-tranh",
+      "upstream_sha256": "b144c11ae74fe040242260f5e350e943d96726b7f20cec347fc573b8e3c47699"
+    }
+  },
+  {
+    "name": "Mê Đọc Truyện Chữ",
+    "category": "dead_has_alt",
+    "reason": "medoctruyenchu.net HTTP 404; có bản encrypt sống medoctruyen.vn (ivanzzz v5)",
+    "alt_candidate": "https://medoctruyen.vn/",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Mê Đọc Truyện Chữ",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/me-oc-truyen-chu/plugin.zip",
+      "version": 3,
+      "source": "https://www.medoctruyenchu.net",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/me-oc-truyen-chu/icon.png",
+      "description": "Đọc truyện trên trang Mê Đọc Truyện Chữ (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 3,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/medoctruyenchu/plugin.zip",
+      "dir": "me-oc-truyen-chu",
+      "upstream_sha256": "35837122c5b1b4d5e37d2b9677afd754e263bdda9b8c6662bf7aa2c208a13991"
+    }
+  },
+  {
+    "name": "Blog Truyện",
+    "category": "blocked",
+    "reason": "HTTP 522",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Blog Truyện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/blog-truyen/plugin.zip",
+      "version": 7,
+      "source": "https://blogtruyen.vn",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/blog-truyen/icon.png",
+      "description": "Đọc truyện trên trang Blog Truyện (tác giả gốc: vBook)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 7,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/blogtruyen/plugin.zip",
+      "dir": "blog-truyen",
+      "upstream_sha256": "31b3e7370594820e7500f669e7cbf1d82fda03ee5bc32b19a19999eb0b92fc9b"
+    }
+  },
+  {
+    "name": "Sàn Truyện",
+    "category": "blocked",
+    "reason": "HTTP 522",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "Sàn Truyện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/san-truyen/plugin.zip",
+      "version": 2,
+      "source": "http://santruyen.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/san-truyen/icon.png",
+      "description": "Đọc truyện trên trang Sàn Truyện (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 2,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/santruyen/plugin.zip",
+      "dir": "san-truyen",
+      "upstream_sha256": "4053ce65663052d3760ca931db4227c968bf0abbfc38995f8a4ed158cea5d38f"
+    }
+  },
+  {
+    "name": "TruyệnTR",
+    "category": "dead",
+    "reason": "list: HTTP 0",
+    "alt_candidate": "",
+    "archived_at": "2026-12-20",
+    "entry": {
+      "name": "TruyệnTR",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyentr/plugin.zip",
+      "version": 6,
+      "source": "https://truyenazz.vn",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyentr/icon.png",
+      "description": "Đọc truyện trên trang TruyệnTR (tác giả gốc: vBook)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    "lock": {
+      "upstream": "Darkrai9x/vbook-extensions",
+      "commit": "fad55a655ffc09847f274e494959fee8cbbd9f30",
+      "version": 6,
+      "upstream_path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/fad55a655ffc09847f274e494959fee8cbbd9f30/truyentr/plugin.zip",
+      "dir": "truyentr",
+      "upstream_sha256": "7b8d831e3a506f81bf83f0aad02b240a3ec0d0c120101a7119d3a890dadba1ba"
+    }
+  }
+]
