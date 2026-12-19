@@ -916,6 +916,138 @@
       "description": "Đọc truyện trên trang xinyushuwu. tác giả hajljnopera mà xóa rồi, dat-bi sửa (tác giả gốc: B)",
       "type": "chinese_novel",
       "locale": "vi-VN"
+    },
+    {
+      "name": "Con Đường Bá Chủ",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/con-uong-ba-chu/plugin.zip",
+      "version": 22,
+      "source": "https://akaytruyen.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/con-uong-ba-chu/icon.png",
+      "description": "Akaytruyen.com là web đọc truyện chính chủ duy nhất của tác giả AkayHau. (tác giả gốc: longvuu)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Dingdian 【顶点】",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/dingdian/plugin.zip",
+      "version": 1,
+      "source": "https://www.dingdian666.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/dingdian/icon.png",
+      "description": "Đọc truyện trên trang www.dingdian666.com (tác giả gốc: Nhocconsr)",
+      "type": "chinese_novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "dualeotruyenfull",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/dualeotruyenfull/plugin.zip",
+      "version": 5,
+      "source": "https://dualeotruyenfull.net",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/dualeotruyenfull/icon.png",
+      "description": "Dưa Leo Truyện Full - Đọc truyện chữ online (tác giả gốc: Meo)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "ManhuaVN [Free]",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/manhuavn-free/plugin.zip",
+      "version": 2,
+      "source": "https://manhuavn.top",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/manhuavn-free/icon.png",
+      "description": "Đọc truyện trên trang manhuavn (tác giả gốc: Nhocconsr)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "MeTruyenChu",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/metruyenchu/plugin.zip",
+      "version": 17,
+      "source": "https://metruyenchu.com.vn",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/metruyenchu/icon.png",
+      "description": "MeTruyenChu - Đọc truyện chữ online miễn phí, không quảng cáo (tác giả gốc: Meo)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Mộng Truyện",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/mong-truyen/plugin.zip",
+      "version": 2,
+      "source": "https://mongtruyen.com/",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/mong-truyen/icon.png",
+      "description": "Đọc truyện trên trang Mộng Truyện (tác giả gốc: HieuDM)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Mùa Hè Có Ve",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/mua-he-co-ve/plugin.zip",
+      "version": 10,
+      "source": "https://muahecove.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/mua-he-co-ve/icon.png",
+      "description": "Truyện ngôn tình, hiện đại, cổ đại - muahecove.com (tác giả gốc: Meo)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "SayHentai -18+",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/sayhentai-18/plugin.zip",
+      "version": 3,
+      "source": "https://sayhentai.cx",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/sayhentai-18/icon.png",
+      "description": "SayHentai - truyen hentai, manhwa 18+ tieng Viet (tác giả gốc: Meo)",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Storya",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/storya/plugin.zip",
+      "version": 12,
+      "source": "https://storya.click",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/storya/icon.png",
+      "description": "Storya - Đọc truyện chữ online miễn phí (tác giả gốc: Meo)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Truyện Kim Dung",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-kim-dung/plugin.zip",
+      "version": 2,
+      "source": "https://truyenkimdung.net",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/truyen-kim-dung/icon.png",
+      "description": "Đọc các bản dịch tiểu thuyết Kim Dung trên truyenkimdung.net (tác giả gốc: Meo)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Valvrareteam",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/valvrareteam/plugin.zip",
+      "version": 10,
+      "source": "https://valvrareteam.net",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/valvrareteam/icon.png",
+      "description": "Light Novel Vietsub - Valvrareteam (tác giả gốc: Meo)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Wattpad - Tiếng Việt",
+      "author": "Yellowduckcircle",
+      "path": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/wattpad-tieng-viet/plugin.zip",
+      "version": 22,
+      "source": "https://www.wattpad.com",
+      "icon": "https://raw.githubusercontent.com/Yellowduckcircle/extension/main/ext/wattpad-tieng-viet/icon.png",
+      "description": "Đọc truyện tiếng Việt trên Wattpad (tác giả gốc: Meo)",
+      "type": "novel",
+      "locale": "vi"
     }
   ]
 }

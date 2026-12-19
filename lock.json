@@ -653,5 +653,101 @@
     "upstream_path": "https://raw.githubusercontent.com/dat-bi/ext-vbook/2f27df3f90e83acbe6fed4ae13c8728ee85c679b/extensions/xinyushuwu/plugin.zip",
     "dir": "xinyushuwu",
     "upstream_sha256": "5717b1e3f2f0ee89d09e76e3b6aa5b6d31c29a0435d9951fb565e66dd312edec"
+  },
+  "Con Đường Bá Chủ": {
+    "upstream": "longvuu/vbook-extensions",
+    "commit": "746bc3fd50a0fc0d5b84adec4db49ef617e818b8",
+    "version": 22,
+    "upstream_path": "https://raw.githubusercontent.com/longvuu/vbook-extensions/746bc3fd50a0fc0d5b84adec4db49ef617e818b8/conduongbachu/plugin.zip",
+    "dir": "con-uong-ba-chu",
+    "upstream_sha256": "544dc4113e898f76b2faa197107fbcea851dbffc6308b4d39ad9fcb462f87339"
+  },
+  "Dingdian 【顶点】": {
+    "upstream": "lethituyen/vbooks-extension",
+    "commit": "72439ef47fd6aabb0372db1b1763cf8a1e4d8340",
+    "version": 1,
+    "upstream_path": "https://raw.githubusercontent.com/lethituyen/vbooks-extension/72439ef47fd6aabb0372db1b1763cf8a1e4d8340/dingdian/plugin.zip",
+    "dir": "dingdian",
+    "upstream_sha256": "b47d901b6e2162ca07491e64e233c006a604f5366dfa8ddf2ed532b5fffdf0b4"
+  },
+  "dualeotruyenfull": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 5,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/dualeo/plugin.zip",
+    "dir": "dualeotruyenfull",
+    "upstream_sha256": "a18a68ee5b40fada2b2090118343e22193df8ece5425ae3212abda08e78c8a0e"
+  },
+  "ManhuaVN [Free]": {
+    "upstream": "lethituyen/vbooks-extension",
+    "commit": "72439ef47fd6aabb0372db1b1763cf8a1e4d8340",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/lethituyen/vbooks-extension/72439ef47fd6aabb0372db1b1763cf8a1e4d8340/manhuavn/plugin.zip",
+    "dir": "manhuavn-free",
+    "upstream_sha256": "43ee128be0fba13fffb46e571bf99511c6f03a9bfd15fa115849118fceed1626"
+  },
+  "MeTruyenChu": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 17,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/metruyenchu/plugin.zip",
+    "dir": "metruyenchu",
+    "upstream_sha256": "cd942fac48bdc189a36cec73af4fd20693d2b3a0185037945ceb0b5151f0cbd2"
+  },
+  "Mộng Truyện": {
+    "upstream": "hieu45666/vbook_ext",
+    "commit": "4570679430a7dbe7d931eda6bf5bebe95424e0aa",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/hieu45666/vbook_ext/4570679430a7dbe7d931eda6bf5bebe95424e0aa/MongTruyen/plugin.zip",
+    "dir": "mong-truyen",
+    "upstream_sha256": "68bc2a971bff96bbcaa18a14dfc5e20386092ffb2019dc6481698b9e18310908"
+  },
+  "Mùa Hè Có Ve": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 10,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/muahecove/plugin.zip",
+    "dir": "mua-he-co-ve",
+    "upstream_sha256": "ab077ff3e0d3a592cf74ce85967efeac0c2a75c477ce60182abd1626b16dbfad"
+  },
+  "SayHentai -18+": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 3,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/comic/sayhentai/plugin.zip",
+    "dir": "sayhentai-18",
+    "upstream_sha256": "f108b6921fa9cae104fd798495c60c938b5cedc1e65f7f67332df7779f39c53d"
+  },
+  "Storya": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 12,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/storya/plugin.zip",
+    "dir": "storya",
+    "upstream_sha256": "f6a4e45882f923d5d8e397d9f579a13a451621d77e2dc7cd38a44c1ae0c5c19e"
+  },
+  "Truyện Kim Dung": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 2,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/truyenkimdung/plugin.zip",
+    "dir": "truyen-kim-dung",
+    "upstream_sha256": "72f59203f867bed0a232d9372a3db7e1573b129a8aa560d4c9240a429a6960aa"
+  },
+  "Valvrareteam": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 10,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/valvrareteam/plugin.zip",
+    "dir": "valvrareteam",
+    "upstream_sha256": "02e053d0dd10912f371ed63bb07348d34ea3a30e68e9ac89b52e8959fb3d63fc"
+  },
+  "Wattpad - Tiếng Việt": {
+    "upstream": "hienpro00123/vbook_MeoU",
+    "commit": "ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2",
+    "version": 22,
+    "upstream_path": "https://raw.githubusercontent.com/hienpro00123/vbook_MeoU/ff0e8956ba6785bf8bd0a25ba1b8dd828fb89bc2/novel/wattpad/plugin.zip",
+    "dir": "wattpad-tieng-viet",
+    "upstream_sha256": "92dc64f988b0a6fc91dbedb03fc2221babb2f09cb4c4d92125feeea1ce0958cb"
   }
 }
